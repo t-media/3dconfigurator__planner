@@ -5,14 +5,10 @@ node_modules/
 .DS_Store
 
 # wynik builda (npm run dev / prod) – generowany z resources/ i public/index.html
-public/js/
+# (public/js/app.js jest w repozytorium)
 public/mix-manifest.json
 public/models/
 public/demo/
 
 # konfiguracje zapisywane przez użytkowników (api/configurations.php)
 public/data/configurations/*.json
-
-# źródłowy model siłowni (59 MB) – urządzenia są z niego wydzielone do components/objects/gym-*;
-# potrzebny tylko do ponownego podziału (tools/split-gym-equipment.mjs)
-resources/models/*.glb
