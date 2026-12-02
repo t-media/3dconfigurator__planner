@@ -1,0 +1,1084 @@
+{
+  "name": "Siłownia duża",
+  "points": [
+    {
+      "id": "p1",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "id": "p2",
+      "x": 24,
+      "z": 0
+    },
+    {
+      "id": "p3",
+      "x": 30,
+      "z": 0
+    },
+    {
+      "id": "p4",
+      "x": 30,
+      "z": 5.5
+    },
+    {
+      "id": "p5",
+      "x": 30,
+      "z": 11
+    },
+    {
+      "id": "p6",
+      "x": 30,
+      "z": 16
+    },
+    {
+      "id": "p7",
+      "x": 24,
+      "z": 16
+    },
+    {
+      "id": "p8",
+      "x": 0,
+      "z": 16
+    },
+    {
+      "id": "p9",
+      "x": 24,
+      "z": 5.5
+    },
+    {
+      "id": "p10",
+      "x": 24,
+      "z": 11
+    }
+  ],
+  "walls": [
+    {
+      "uuid": "7b0948f3-722f-4e5f-8c0d-1e9475415766",
+      "name": "Północna – sala",
+      "points": [
+        "p1",
+        "p2"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "94fd3ffc-7b86-4398-ab95-2903e0462d99",
+      "name": "Północna – szatnia",
+      "points": [
+        "p2",
+        "p3"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "f7d3d061-a47f-4b3f-8af5-f5cf1ac7fda3",
+      "name": "Wschodnia (1)",
+      "points": [
+        "p3",
+        "p4"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "4098c880-f534-423d-bbf8-5ead2f780c6f",
+      "name": "Wschodnia (2)",
+      "points": [
+        "p4",
+        "p5"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "320480b1-f178-44e6-a92b-ac6de419894c",
+      "name": "Wschodnia (3)",
+      "points": [
+        "p5",
+        "p6"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "c59cd5b1-9c18-47e5-8ad8-1d595652561e",
+      "name": "Południowa – recepcja",
+      "points": [
+        "p6",
+        "p7"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "01f263b4-79e2-4119-bc34-72fcf961e86c",
+      "name": "Południowa – sala",
+      "points": [
+        "p7",
+        "p8"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "db54e4c8-8723-414c-840f-7ba2e6e24fc9",
+      "name": "Zachodnia",
+      "points": [
+        "p8",
+        "p1"
+      ],
+      "thickness": 0.3,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "0095b84d-44e3-48cb-903e-a6ab4794312a",
+      "name": "Sala | szatnia męska",
+      "points": [
+        "p2",
+        "p9"
+      ],
+      "thickness": 0.15,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "768a46fb-72e4-440b-837f-8b4253f028b0",
+      "name": "Sala | szatnia damska",
+      "points": [
+        "p9",
+        "p10"
+      ],
+      "thickness": 0.15,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "da995c5b-6dc6-4308-8749-410ae8cc644a",
+      "name": "Sala | recepcja",
+      "points": [
+        "p10",
+        "p7"
+      ],
+      "thickness": 0.15,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "0c029bd8-f57e-4006-a652-6e0b9634de5e",
+      "name": "Szatnia męska | damska",
+      "points": [
+        "p9",
+        "p4"
+      ],
+      "thickness": 0.12,
+      "height": 3.2,
+      "side": "internal"
+    },
+    {
+      "uuid": "5667d333-6d4f-481f-af5d-49771dbd011d",
+      "name": "Szatnia damska | recepcja",
+      "points": [
+        "p10",
+        "p5"
+      ],
+      "thickness": 0.12,
+      "height": 3.2,
+      "side": "internal"
+    }
+  ],
+  "rooms": [
+    {
+      "uuid": "b00c645c-638e-4812-ba17-0c947ab6bcad",
+      "name": "Sala treningowa",
+      "points": [
+        "p1",
+        "p2",
+        "p9",
+        "p10",
+        "p7",
+        "p8"
+      ],
+      "floor": "rubber-gym"
+    },
+    {
+      "uuid": "e5dc2582-bed4-4a54-98a3-446a66a3abd3",
+      "name": "Szatnia męska",
+      "points": [
+        "p2",
+        "p3",
+        "p4",
+        "p9"
+      ],
+      "floor": "tile-white-gres"
+    },
+    {
+      "uuid": "c3fac3b1-1930-41ce-9f5a-1ddd066dfa08",
+      "name": "Szatnia damska",
+      "points": [
+        "p9",
+        "p4",
+        "p5",
+        "p10"
+      ],
+      "floor": "tile-white-gres"
+    },
+    {
+      "uuid": "3773e897-d53d-4daa-acc1-01d3f56535d5",
+      "name": "Recepcja",
+      "points": [
+        "p10",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "floor": "tile-concrete"
+    }
+  ],
+  "dimensions": [],
+  "objects": [
+    {
+      "uuid": "93519e68-99b9-4dca-bf05-451457fd6ed1",
+      "type": "gym-treadmill",
+      "name": "Bieżnia 1",
+      "x": 1,
+      "z": 1.5,
+      "rotation": 0,
+      "width": 0.846,
+      "height": 1.682,
+      "depth": 2.155
+    },
+    {
+      "uuid": "337ffd45-415f-4a8b-ab55-42e4dd491b80",
+      "type": "gym-treadmill",
+      "name": "Bieżnia 2",
+      "x": 2.1,
+      "z": 1.5,
+      "rotation": 0,
+      "width": 0.846,
+      "height": 1.682,
+      "depth": 2.155
+    },
+    {
+      "uuid": "113828de-2976-4dfb-a833-1fbfe59e898c",
+      "type": "gym-treadmill",
+      "name": "Bieżnia 3",
+      "x": 3.2,
+      "z": 1.5,
+      "rotation": 0,
+      "width": 0.846,
+      "height": 1.682,
+      "depth": 2.155
+    },
+    {
+      "uuid": "5d228d89-efb4-4cf7-8233-996d30c92fa1",
+      "type": "gym-treadmill",
+      "name": "Bieżnia 4",
+      "x": 4.3,
+      "z": 1.5,
+      "rotation": 0,
+      "width": 0.846,
+      "height": 1.682,
+      "depth": 2.155
+    },
+    {
+      "uuid": "58c13494-faf0-423f-bb20-c36c41b0c6e1",
+      "type": "gym-treadmill",
+      "name": "Bieżnia 5",
+      "x": 5.4,
+      "z": 1.5,
+      "rotation": 0,
+      "width": 0.846,
+      "height": 1.682,
+      "depth": 2.155
+    },
+    {
+      "uuid": "8412ae56-8393-4f8d-9b55-272d87aef5cc",
+      "type": "gym-elliptical",
+      "name": "Orbitrek 1",
+      "x": 6.6,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 0.73,
+      "height": 1.515,
+      "depth": 1.282
+    },
+    {
+      "uuid": "5ac239fc-8ced-413b-afcf-8e8036980801",
+      "type": "gym-elliptical",
+      "name": "Orbitrek 2",
+      "x": 7.6,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 0.73,
+      "height": 1.515,
+      "depth": 1.282
+    },
+    {
+      "uuid": "f0bc173a-3877-4b2f-b4b1-9b2704ff0a21",
+      "type": "gym-exercise-bike",
+      "name": "Rower stacjonarny 1",
+      "x": 8.6,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 0.675,
+      "height": 1.514,
+      "depth": 1.188
+    },
+    {
+      "uuid": "1c6006c1-90f5-4c8c-9230-d04df4d1a891",
+      "type": "gym-exercise-bike",
+      "name": "Rower stacjonarny 2",
+      "x": 9.5,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 0.675,
+      "height": 1.514,
+      "depth": 1.188
+    },
+    {
+      "uuid": "0b856599-ddb4-4be4-9c11-7954724551ed",
+      "type": "gym-exercise-bike",
+      "name": "Rower stacjonarny 3",
+      "x": 10.4,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 0.675,
+      "height": 1.514,
+      "depth": 1.188
+    },
+    {
+      "uuid": "8b488c1e-a8c0-4e4c-b928-6986a9973f56",
+      "type": "gym-lat-pulldown",
+      "name": "Wyciąg górny 1",
+      "x": 12.5,
+      "z": 1,
+      "rotation": 0,
+      "width": 1.503,
+      "height": 2.804,
+      "depth": 1.223
+    },
+    {
+      "uuid": "992adde1-807b-4e3e-8413-ce80e08c76d0",
+      "type": "gym-leg-curl",
+      "name": "Maszyna do uginania nóg 1",
+      "x": 14.2,
+      "z": 1.3,
+      "rotation": 0,
+      "width": 0.934,
+      "height": 2.463,
+      "depth": 1.901
+    },
+    {
+      "uuid": "733f3c63-8f13-4b95-85c5-39460cf5504b",
+      "type": "gym-leg-extension",
+      "name": "Maszyna do prostowania nóg 1",
+      "x": 15.6,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 0.971,
+      "height": 2.463,
+      "depth": 1.538
+    },
+    {
+      "uuid": "a02bdccb-59ac-4ae8-80e9-69b4014f735f",
+      "type": "gym-pec-deck",
+      "name": "Butterfly 1",
+      "x": 17.4,
+      "z": 1.1,
+      "rotation": 0,
+      "width": 1.63,
+      "height": 2.433,
+      "depth": 1.473
+    },
+    {
+      "uuid": "7d6f5dcb-264a-470d-b3ee-f96758985d43",
+      "type": "gym-chest-press",
+      "name": "Maszyna do wyciskania 1",
+      "x": 19.6,
+      "z": 1.3,
+      "rotation": 0,
+      "width": 1.733,
+      "height": 2.118,
+      "depth": 1.891
+    },
+    {
+      "uuid": "4582f46a-d641-4186-9002-7857c47e8d5b",
+      "type": "gym-calf-raise",
+      "name": "Maszyna do łydek 1",
+      "x": 21.4,
+      "z": 1.2,
+      "rotation": 0,
+      "width": 0.591,
+      "height": 1.024,
+      "depth": 1.568
+    },
+    {
+      "uuid": "1834b8a0-a4b5-4b63-b65b-e69b09931280",
+      "type": "gym-leg-press",
+      "name": "Suwnica do nóg 1",
+      "x": 19,
+      "z": 4.6,
+      "rotation": 0,
+      "width": 1.441,
+      "height": 1.671,
+      "depth": 2.803
+    },
+    {
+      "uuid": "e1192264-f2fe-47ee-8d92-f6777f2b196f",
+      "type": "gym-hack-squat",
+      "name": "Hack przysiad 1",
+      "x": 21,
+      "z": 4.6,
+      "rotation": 0,
+      "width": 1.474,
+      "height": 1.671,
+      "depth": 3.041
+    },
+    {
+      "uuid": "877d55fa-cce6-4db0-9435-a27d927afeff",
+      "type": "gym-cable-crossover",
+      "name": "Brama (crossover) 1",
+      "x": 0.75,
+      "z": 8,
+      "rotation": 90,
+      "width": 5.072,
+      "height": 2.705,
+      "depth": 0.798
+    },
+    {
+      "uuid": "cd3617dc-e0d8-4f24-a017-fc0778d07919",
+      "type": "gym-bench-press",
+      "name": "Ławka do wyciskania 1",
+      "x": 5,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.148,
+      "height": 1.505,
+      "depth": 1.769
+    },
+    {
+      "uuid": "963a676a-ea94-4755-bd32-d46db2489111",
+      "type": "gym-bench-press",
+      "name": "Ławka do wyciskania 2",
+      "x": 8,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.148,
+      "height": 1.505,
+      "depth": 1.769
+    },
+    {
+      "uuid": "b6d65879-9544-46f4-98ed-c342d3a87a70",
+      "type": "gym-bench-incline",
+      "name": "Ławka skośna dodatnia 1",
+      "x": 11,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.148,
+      "height": 1.498,
+      "depth": 1.761
+    },
+    {
+      "uuid": "8fecdf4a-b8c1-4b1d-8099-b1d8d94de176",
+      "type": "gym-bench-decline",
+      "name": "Ławka skośna ujemna 1",
+      "x": 14,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.148,
+      "height": 1.5,
+      "depth": 1.863
+    },
+    {
+      "uuid": "cfd352b9-2ab0-4576-b34f-fd62f4cd532c",
+      "type": "gym-squat-rack",
+      "name": "Klatka do przysiadów 1",
+      "x": 2.5,
+      "z": 15.2,
+      "rotation": 0,
+      "width": 2.403,
+      "height": 2.019,
+      "depth": 0.894
+    },
+    {
+      "uuid": "009d8db5-2863-4c38-8728-8fbba297a74a",
+      "type": "gym-squat-rack",
+      "name": "Klatka do przysiadów 2",
+      "x": 5.4,
+      "z": 15.2,
+      "rotation": 0,
+      "width": 2.403,
+      "height": 2.019,
+      "depth": 0.894
+    },
+    {
+      "uuid": "67c5e02e-7486-4158-9159-c6d37692c06d",
+      "type": "gym-dumbbell-rack",
+      "name": "Stojak z hantlami 1",
+      "x": 9,
+      "z": 15.45,
+      "rotation": 0,
+      "width": 0.879,
+      "height": 1.064,
+      "depth": 0.34
+    },
+    {
+      "uuid": "d43a5e10-b462-4e94-9093-01cec7fefe14",
+      "type": "gym-dumbbell-rack",
+      "name": "Stojak z hantlami 2",
+      "x": 10,
+      "z": 15.45,
+      "rotation": 0,
+      "width": 0.879,
+      "height": 1.064,
+      "depth": 0.34
+    },
+    {
+      "uuid": "c504dc5f-bc17-4713-8fdd-c318f3a21c2d",
+      "type": "gym-dumbbell-rack",
+      "name": "Stojak z hantlami 3",
+      "x": 12,
+      "z": 15.45,
+      "rotation": 0,
+      "width": 0.879,
+      "height": 1.064,
+      "depth": 0.34
+    },
+    {
+      "uuid": "d68f148a-3f17-45cf-b62c-53a6054acc57",
+      "type": "gym-dumbbell-rack",
+      "name": "Stojak z hantlami 4",
+      "x": 13,
+      "z": 15.45,
+      "rotation": 0,
+      "width": 0.879,
+      "height": 1.064,
+      "depth": 0.34
+    },
+    {
+      "uuid": "73b356aa-cdfe-4329-ab5c-4e4bd4dce130",
+      "type": "gym-plate-rack",
+      "name": "Stojak na talerze 1",
+      "x": 7.5,
+      "z": 15.35,
+      "rotation": 0,
+      "width": 0.474,
+      "height": 0.977,
+      "depth": 0.564
+    },
+    {
+      "uuid": "370d6ccb-6750-4a80-945a-71a63b7edc79",
+      "type": "gym-plate-rack",
+      "name": "Stojak na talerze 2",
+      "x": 14.5,
+      "z": 15.35,
+      "rotation": 0,
+      "width": 0.474,
+      "height": 0.977,
+      "depth": 0.564
+    },
+    {
+      "uuid": "634f296c-98f3-44c3-81ca-7c14674b12a6",
+      "type": "gym-bench",
+      "name": "Ławka regulowana 1",
+      "x": 9.5,
+      "z": 13.4,
+      "rotation": 0,
+      "width": 0.621,
+      "height": 1.182,
+      "depth": 1.283
+    },
+    {
+      "uuid": "b56e48ff-f0f2-4922-8a6d-95ba6c7e93de",
+      "type": "gym-bench",
+      "name": "Ławka regulowana 2",
+      "x": 12.5,
+      "z": 13.4,
+      "rotation": 0,
+      "width": 0.621,
+      "height": 1.182,
+      "depth": 1.283
+    },
+    {
+      "uuid": "7ae070fa-da77-481b-98af-e689674a38ab",
+      "type": "gym-preacher-curl",
+      "name": "Modlitewnik z gryfem 1",
+      "x": 17.5,
+      "z": 9,
+      "rotation": 0,
+      "width": 1.682,
+      "height": 1.056,
+      "depth": 0.621
+    },
+    {
+      "uuid": "5cfa3139-958e-48a0-a43a-402ddd9e42d5",
+      "type": "gym-mats",
+      "name": "Maty do ćwiczeń 1",
+      "x": 16.5,
+      "z": 13.5,
+      "rotation": 0,
+      "width": 0.568,
+      "height": 0.107,
+      "depth": 1.028
+    },
+    {
+      "uuid": "873198a6-a407-4819-8829-364d788238b6",
+      "type": "gym-mats",
+      "name": "Maty do ćwiczeń 2",
+      "x": 17.2,
+      "z": 13.5,
+      "rotation": 0,
+      "width": 0.568,
+      "height": 0.107,
+      "depth": 1.028
+    },
+    {
+      "uuid": "e3b136ce-9869-4fe5-bd26-b2f7b6425e13",
+      "type": "gym-mats",
+      "name": "Maty do ćwiczeń 3",
+      "x": 17.9,
+      "z": 13.5,
+      "rotation": 0,
+      "width": 0.568,
+      "height": 0.107,
+      "depth": 1.028
+    },
+    {
+      "uuid": "abdbd28b-e5b0-4bf7-b62c-a460749ae311",
+      "type": "gym-mats",
+      "name": "Maty do ćwiczeń 4",
+      "x": 18.6,
+      "z": 13.5,
+      "rotation": 0,
+      "width": 0.568,
+      "height": 0.107,
+      "depth": 1.028
+    },
+    {
+      "uuid": "d72f58b7-065f-4429-8c0f-e6db8e109a64",
+      "type": "plant",
+      "name": "Kwiat 1",
+      "x": 23.4,
+      "z": 15.2,
+      "rotation": 0,
+      "width": 0.5,
+      "height": 1.2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "dd7b9d4c-18b6-4cdd-9265-68966a221970",
+      "type": "plant",
+      "name": "Kwiat 2",
+      "x": 0.7,
+      "z": 15.2,
+      "rotation": 0,
+      "width": 0.5,
+      "height": 1.2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "8a40fc75-94e8-46a0-9d8a-2934fd5a7dff",
+      "type": "wardrobe",
+      "name": "Szafka na ubrania 1",
+      "x": 24.8,
+      "z": 0.65,
+      "rotation": 0,
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.6
+    },
+    {
+      "uuid": "3898e256-5be0-4998-9717-426d19c66584",
+      "type": "wardrobe",
+      "name": "Szafka na ubrania 2",
+      "x": 26,
+      "z": 0.65,
+      "rotation": 0,
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.6
+    },
+    {
+      "uuid": "6a65acc2-8834-451f-80da-b8ccae6b7e24",
+      "type": "wardrobe",
+      "name": "Szafka na ubrania 3",
+      "x": 27.2,
+      "z": 0.65,
+      "rotation": 0,
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.6
+    },
+    {
+      "uuid": "351ee249-1794-4fa8-98af-1a3792ef272c",
+      "type": "shower",
+      "name": "Prysznic 1",
+      "x": 29.2,
+      "z": 0.8,
+      "rotation": 0,
+      "width": 0.9,
+      "height": 2,
+      "depth": 0.9
+    },
+    {
+      "uuid": "a4472705-ff79-44b8-a15a-c1a0aadaa812",
+      "type": "vanity-cabinet",
+      "name": "Umywalka 1",
+      "x": 29.4,
+      "z": 3.5,
+      "rotation": 270,
+      "width": 0.8,
+      "height": 0.85,
+      "depth": 0.5
+    },
+    {
+      "uuid": "9305c29e-7f78-4df3-925d-8fbdf7d67fc2",
+      "type": "wardrobe",
+      "name": "Szafka na ubrania 4",
+      "x": 24.8,
+      "z": 10.6,
+      "rotation": 180,
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.6
+    },
+    {
+      "uuid": "9f7fa1e1-e982-44be-b18c-bee7e1f5d0ec",
+      "type": "wardrobe",
+      "name": "Szafka na ubrania 5",
+      "x": 26,
+      "z": 10.6,
+      "rotation": 180,
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.6
+    },
+    {
+      "uuid": "83d9eb53-aea0-4942-afc1-30d392015b77",
+      "type": "wardrobe",
+      "name": "Szafka na ubrania 6",
+      "x": 27.2,
+      "z": 10.6,
+      "rotation": 180,
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.6
+    },
+    {
+      "uuid": "149aefb1-49d1-4195-a6c7-cee6cf9b75a9",
+      "type": "shower",
+      "name": "Prysznic 2",
+      "x": 29.2,
+      "z": 10.45,
+      "rotation": 180,
+      "width": 0.9,
+      "height": 2,
+      "depth": 0.9
+    },
+    {
+      "uuid": "a1866c16-250f-4193-aaa4-143e1e6e4648",
+      "type": "vanity-cabinet",
+      "name": "Umywalka 2",
+      "x": 29.4,
+      "z": 7,
+      "rotation": 270,
+      "width": 0.8,
+      "height": 0.85,
+      "depth": 0.5
+    },
+    {
+      "uuid": "35023540-7d6d-4bc3-9558-2134996ddcc3",
+      "type": "kitchen-cabinet",
+      "name": "Lada recepcji 1",
+      "x": 26.5,
+      "z": 13,
+      "rotation": 180,
+      "width": 0.6,
+      "height": 0.9,
+      "depth": 0.6
+    },
+    {
+      "uuid": "e67762dd-3d73-4dd6-af12-bc6204dee63b",
+      "type": "kitchen-cabinet",
+      "name": "Lada recepcji 2",
+      "x": 27.1,
+      "z": 13,
+      "rotation": 180,
+      "width": 0.6,
+      "height": 0.9,
+      "depth": 0.6
+    },
+    {
+      "uuid": "ac649cfb-1211-41b2-8ae6-f60cc6e3adea",
+      "type": "kitchen-cabinet",
+      "name": "Lada recepcji 3",
+      "x": 27.7,
+      "z": 13,
+      "rotation": 180,
+      "width": 0.6,
+      "height": 0.9,
+      "depth": 0.6
+    },
+    {
+      "uuid": "08200fb3-e108-4ac1-a653-567e3d429036",
+      "type": "sofa",
+      "name": "Sofa 1",
+      "x": 29.2,
+      "z": 13.6,
+      "rotation": 270,
+      "width": 2,
+      "height": 0.85,
+      "depth": 0.9
+    },
+    {
+      "uuid": "e95bbe58-e91d-4171-a081-af1142e82487",
+      "type": "armchair",
+      "name": "Fotel 1",
+      "x": 25.2,
+      "z": 15.1,
+      "rotation": 180,
+      "width": 0.85,
+      "height": 0.9,
+      "depth": 0.85
+    },
+    {
+      "uuid": "1f3fa85b-869c-4184-9e70-a1c5dd9f8c04",
+      "type": "plant",
+      "name": "Kwiat 3",
+      "x": 24.5,
+      "z": 11.5,
+      "rotation": 0,
+      "width": 0.5,
+      "height": 1.2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "3409e3dc-e94f-47b7-a21c-3860a0a9c5d1",
+      "type": "rug-medium",
+      "name": "Wycieraczka 1",
+      "x": 27,
+      "z": 14.8,
+      "rotation": 0,
+      "width": 2,
+      "height": 0.015,
+      "depth": 1.4
+    }
+  ],
+  "openings": [
+    {
+      "uuid": "9337115d-4dcd-4cb8-9c62-39e56b73aff8",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne 1",
+      "wall": "7b0948f3-722f-4e5f-8c0d-1e9475415766",
+      "offset": 3,
+      "width": 2.4,
+      "height": 2.4,
+      "depth": 0.09,
+      "sill": 0.4
+    },
+    {
+      "uuid": "c01d6047-0654-4be5-83b3-497b434dece7",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne 2",
+      "wall": "7b0948f3-722f-4e5f-8c0d-1e9475415766",
+      "offset": 7,
+      "width": 2.4,
+      "height": 2.4,
+      "depth": 0.09,
+      "sill": 0.4
+    },
+    {
+      "uuid": "7565f935-eb09-4b84-8173-911650b73e4e",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne 3",
+      "wall": "7b0948f3-722f-4e5f-8c0d-1e9475415766",
+      "offset": 11,
+      "width": 2.4,
+      "height": 2.4,
+      "depth": 0.09,
+      "sill": 0.4
+    },
+    {
+      "uuid": "4e790dd0-f689-4164-8125-35113e21fd3d",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne 4",
+      "wall": "7b0948f3-722f-4e5f-8c0d-1e9475415766",
+      "offset": 15,
+      "width": 2.4,
+      "height": 2.4,
+      "depth": 0.09,
+      "sill": 0.4
+    },
+    {
+      "uuid": "3522d2a4-bdfb-4da8-b6f4-2d8ce5500676",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne 5",
+      "wall": "7b0948f3-722f-4e5f-8c0d-1e9475415766",
+      "offset": 19,
+      "width": 2.4,
+      "height": 2.4,
+      "depth": 0.09,
+      "sill": 0.4
+    },
+    {
+      "uuid": "4a25e474-95a4-411d-81e0-fdf1647deb57",
+      "type": "window-double",
+      "name": "Okno 1",
+      "wall": "01f263b4-79e2-4119-bc34-72fcf961e86c",
+      "offset": 4,
+      "width": 1.5,
+      "height": 1.4,
+      "depth": 0.09,
+      "sill": 1.2
+    },
+    {
+      "uuid": "c71f66d1-45e7-4c16-85e4-8f19efff44df",
+      "type": "window-double",
+      "name": "Okno 2",
+      "wall": "01f263b4-79e2-4119-bc34-72fcf961e86c",
+      "offset": 20,
+      "width": 1.5,
+      "height": 1.4,
+      "depth": 0.09,
+      "sill": 1.2
+    },
+    {
+      "uuid": "7f10009b-a390-4964-810a-0dcf39849f59",
+      "type": "door-entrance",
+      "name": "Wejście główne",
+      "wall": "c59cd5b1-9c18-47e5-8ad8-1d595652561e",
+      "offset": 3,
+      "width": 1.4,
+      "height": 2.2,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "57aa8c73-0f22-41ee-bf52-51b22a30d3b9",
+      "type": "window-double",
+      "name": "Okno recepcji",
+      "wall": "320480b1-f178-44e6-a92b-ac6de419894c",
+      "offset": 2.5,
+      "width": 1.5,
+      "height": 1.4,
+      "depth": 0.09,
+      "sill": 1
+    },
+    {
+      "uuid": "d0b3b869-f478-479d-a3ba-b66e4af8fda0",
+      "type": "passage",
+      "name": "Przejście z recepcji",
+      "wall": "da995c5b-6dc6-4308-8749-410ae8cc644a",
+      "offset": 2.5,
+      "width": 1.6,
+      "height": 2.3,
+      "depth": 0.09,
+      "sill": 0
+    },
+    {
+      "uuid": "e4f79e02-643c-4c3e-873e-5f1b9bb38120",
+      "type": "door-interior",
+      "name": "Drzwi do szatni męskiej",
+      "wall": "0095b84d-44e3-48cb-903e-a6ab4794312a",
+      "offset": 4.2,
+      "width": 0.9,
+      "height": 2.05,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "d3961721-1d88-4d69-94c5-172ef40475b1",
+      "type": "door-interior",
+      "name": "Drzwi do szatni damskiej",
+      "wall": "768a46fb-72e4-440b-837f-8b4253f028b0",
+      "offset": 1.3,
+      "width": 0.9,
+      "height": 2.05,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "8b678f63-44a3-47ef-b80b-a924662a1bc2",
+      "type": "window-single",
+      "name": "Okno szatni męskiej",
+      "wall": "f7d3d061-a47f-4b3f-8af5-f5cf1ac7fda3",
+      "offset": 2.75,
+      "width": 0.9,
+      "height": 1,
+      "depth": 0.09,
+      "sill": 1.5
+    },
+    {
+      "uuid": "974cdfe0-d62b-41dc-a79f-854785f38bc7",
+      "type": "window-single",
+      "name": "Okno szatni damskiej",
+      "wall": "4098c880-f534-423d-bbf8-5ead2f780c6f",
+      "offset": 2.75,
+      "width": 0.9,
+      "height": 1,
+      "depth": 0.09,
+      "sill": 1.5
+    }
+  ],
+  "wallItems": [
+    {
+      "uuid": "a79ffa66-e875-4080-aaba-e032719ff09e",
+      "type": "tv",
+      "name": "Telewizor 1",
+      "wall": "01f263b4-79e2-4119-bc34-72fcf961e86c",
+      "offset": 8,
+      "side": "left",
+      "elevation": 2,
+      "width": 1.6,
+      "height": 0.9,
+      "depth": 0.06
+    },
+    {
+      "uuid": "90c1cbf8-f011-4991-b3b8-e3859dc30ca3",
+      "type": "tv",
+      "name": "Telewizor 2",
+      "wall": "01f263b4-79e2-4119-bc34-72fcf961e86c",
+      "offset": 16,
+      "side": "left",
+      "elevation": 2,
+      "width": 1.6,
+      "height": 0.9,
+      "depth": 0.06
+    },
+    {
+      "uuid": "2af92fe9-daca-4a12-9d16-e36feee023f4",
+      "type": "picture",
+      "name": "Obraz",
+      "wall": "c59cd5b1-9c18-47e5-8ad8-1d595652561e",
+      "offset": 4.5,
+      "side": "left",
+      "elevation": 1.5,
+      "width": 1,
+      "height": 0.7,
+      "depth": 0.03
+    },
+    {
+      "uuid": "e31f2251-da3b-4cdf-a7b8-75fa00ee1440",
+      "type": "picture",
+      "name": "Plakat",
+      "wall": "db54e4c8-8723-414c-840f-7ba2e6e24fc9",
+      "offset": 8,
+      "side": "left",
+      "elevation": 1.7,
+      "width": 1.6,
+      "height": 1,
+      "depth": 0.03
+    }
+  ]
+}

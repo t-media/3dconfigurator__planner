@@ -1,0 +1,191 @@
+[
+  {
+    "type": "gym-treadmill",
+    "name": "Bieżnia",
+    "width": 0.846,
+    "height": 1.682,
+    "depth": 2.155,
+    "parts": 1,
+    "kb": 310
+  },
+  {
+    "type": "gym-elliptical",
+    "name": "Orbitrek",
+    "width": 0.73,
+    "height": 1.515,
+    "depth": 1.282,
+    "parts": 8,
+    "kb": 758
+  },
+  {
+    "type": "gym-exercise-bike",
+    "name": "Rower stacjonarny",
+    "width": 0.675,
+    "height": 1.514,
+    "depth": 1.188,
+    "parts": 8,
+    "kb": 724
+  },
+  {
+    "type": "gym-bench",
+    "name": "Ławka regulowana",
+    "width": 0.621,
+    "height": 1.182,
+    "depth": 1.283,
+    "parts": 7,
+    "kb": 745
+  },
+  {
+    "type": "gym-bench-press",
+    "name": "Ławka do wyciskania",
+    "width": 2.148,
+    "height": 1.505,
+    "depth": 1.769,
+    "parts": 3,
+    "kb": 769
+  },
+  {
+    "type": "gym-bench-incline",
+    "name": "Ławka skośna dodatnia",
+    "width": 2.148,
+    "height": 1.498,
+    "depth": 1.761,
+    "parts": 8,
+    "kb": 815
+  },
+  {
+    "type": "gym-bench-decline",
+    "name": "Ławka skośna ujemna",
+    "width": 2.148,
+    "height": 1.5,
+    "depth": 1.863,
+    "parts": 6,
+    "kb": 807
+  },
+  {
+    "type": "gym-lat-pulldown",
+    "name": "Wyciąg górny",
+    "width": 1.503,
+    "height": 2.804,
+    "depth": 1.223,
+    "parts": 21,
+    "kb": 831
+  },
+  {
+    "type": "gym-leg-curl",
+    "name": "Maszyna do uginania nóg",
+    "width": 0.934,
+    "height": 2.463,
+    "depth": 1.901,
+    "parts": 16,
+    "kb": 796
+  },
+  {
+    "type": "gym-pec-deck",
+    "name": "Butterfly",
+    "width": 1.63,
+    "height": 2.433,
+    "depth": 1.473,
+    "parts": 22,
+    "kb": 898
+  },
+  {
+    "type": "gym-squat-rack",
+    "name": "Klatka do przysiadów",
+    "width": 2.403,
+    "height": 2.019,
+    "depth": 0.894,
+    "parts": 2,
+    "kb": 719
+  },
+  {
+    "type": "gym-chest-press",
+    "name": "Maszyna do wyciskania",
+    "width": 1.733,
+    "height": 2.118,
+    "depth": 1.891,
+    "parts": 7,
+    "kb": 787
+  },
+  {
+    "type": "gym-leg-press",
+    "name": "Suwnica do nóg",
+    "width": 1.441,
+    "height": 1.671,
+    "depth": 2.803,
+    "parts": 7,
+    "kb": 812
+  },
+  {
+    "type": "gym-hack-squat",
+    "name": "Hack przysiad",
+    "width": 1.474,
+    "height": 1.671,
+    "depth": 3.041,
+    "parts": 7,
+    "kb": 788
+  },
+  {
+    "type": "gym-cable-crossover",
+    "name": "Brama (crossover)",
+    "width": 5.072,
+    "height": 2.705,
+    "depth": 0.798,
+    "parts": 55,
+    "kb": 1141
+  },
+  {
+    "type": "gym-leg-extension",
+    "name": "Maszyna do prostowania nóg",
+    "width": 0.971,
+    "height": 2.463,
+    "depth": 1.538,
+    "parts": 19,
+    "kb": 819
+  },
+  {
+    "type": "gym-calf-raise",
+    "name": "Maszyna do łydek",
+    "width": 0.591,
+    "height": 1.024,
+    "depth": 1.568,
+    "parts": 6,
+    "kb": 748
+  },
+  {
+    "type": "gym-dumbbell-rack",
+    "name": "Stojak z hantlami",
+    "width": 0.879,
+    "height": 1.064,
+    "depth": 0.34,
+    "parts": 11,
+    "kb": 467
+  },
+  {
+    "type": "gym-plate-rack",
+    "name": "Stojak na talerze",
+    "width": 0.474,
+    "height": 0.977,
+    "depth": 0.564,
+    "parts": 1,
+    "kb": 520
+  },
+  {
+    "type": "gym-preacher-curl",
+    "name": "Modlitewnik z gryfem",
+    "width": 1.682,
+    "height": 1.056,
+    "depth": 0.621,
+    "parts": 2,
+    "kb": 419
+  },
+  {
+    "type": "gym-mats",
+    "name": "Maty do ćwiczeń",
+    "width": 0.568,
+    "height": 0.107,
+    "depth": 1.028,
+    "parts": 4,
+    "kb": 309
+  }
+]

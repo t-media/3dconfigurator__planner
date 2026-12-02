@@ -1,0 +1,1056 @@
+{
+  "name": "Hala magazynowa",
+  "points": [
+    {
+      "id": "p1",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "id": "p2",
+      "x": 30,
+      "z": 0
+    },
+    {
+      "id": "p3",
+      "x": 30,
+      "z": 15
+    },
+    {
+      "id": "p4",
+      "x": 30,
+      "z": 20
+    },
+    {
+      "id": "p5",
+      "x": 26,
+      "z": 20
+    },
+    {
+      "id": "p6",
+      "x": 22,
+      "z": 20
+    },
+    {
+      "id": "p7",
+      "x": 0,
+      "z": 20
+    },
+    {
+      "id": "p8",
+      "x": 22,
+      "z": 15
+    },
+    {
+      "id": "p9",
+      "x": 26,
+      "z": 15
+    }
+  ],
+  "walls": [
+    {
+      "uuid": "8a59a162-c05b-4fbb-80e8-02a7720768ee",
+      "name": "Północna (bramy)",
+      "points": [
+        "p1",
+        "p2"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "f961eeb7-107f-4153-9608-db5f6f8b7412",
+      "name": "Wschodnia – hala",
+      "points": [
+        "p2",
+        "p3"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "92d0c470-6ba2-4faf-be4b-a7c43405394d",
+      "name": "Wschodnia – socjal",
+      "points": [
+        "p3",
+        "p4"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "1b4c1599-0090-4a53-8222-f2d241b209f5",
+      "name": "Południowa – socjal",
+      "points": [
+        "p4",
+        "p5"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "e02552fd-22f0-4bac-8f4e-542f53f2ef3e",
+      "name": "Południowa – biuro",
+      "points": [
+        "p5",
+        "p6"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "dabc02e0-2483-4ae3-a0b6-0c202087ed87",
+      "name": "Południowa – hala",
+      "points": [
+        "p6",
+        "p7"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "0a1ce9e3-877f-409f-9778-5c726efdf7da",
+      "name": "Zachodnia",
+      "points": [
+        "p7",
+        "p1"
+      ],
+      "thickness": 0.3,
+      "height": 7,
+      "side": "internal"
+    },
+    {
+      "uuid": "fe15b1a6-ce16-44cb-91ea-9bc9ed2d81b4",
+      "name": "Hala | biuro",
+      "points": [
+        "p8",
+        "p9"
+      ],
+      "thickness": 0.12,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "017eca45-8d8b-4244-ac0e-eb767b97b11e",
+      "name": "Hala | socjal",
+      "points": [
+        "p9",
+        "p3"
+      ],
+      "thickness": 0.12,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "c5a9bfc9-4201-412f-8411-95a3e19a2d93",
+      "name": "Biuro – ściana zachodnia",
+      "points": [
+        "p8",
+        "p6"
+      ],
+      "thickness": 0.12,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "dec76658-cd6f-499f-bbd6-e4853a569781",
+      "name": "Biuro | socjal",
+      "points": [
+        "p9",
+        "p5"
+      ],
+      "thickness": 0.12,
+      "height": 3,
+      "side": "internal"
+    }
+  ],
+  "rooms": [
+    {
+      "uuid": "81ca8509-aa7d-46d6-89c1-1b2d5e7a0974",
+      "name": "Hala magazynowa",
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p9",
+        "p8",
+        "p6",
+        "p7"
+      ],
+      "floor": "concrete-floor"
+    },
+    {
+      "uuid": "608324d3-79da-4eb3-adae-7b3e8a780c12",
+      "name": "Biuro",
+      "points": [
+        "p8",
+        "p9",
+        "p5",
+        "p6"
+      ],
+      "floor": "oak-grey-wide"
+    },
+    {
+      "uuid": "0b9dba3e-264e-4a03-a27e-4c85ca74618d",
+      "name": "Socjal",
+      "points": [
+        "p9",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "floor": "tile-white-gres"
+    }
+  ],
+  "dimensions": [],
+  "objects": [
+    {
+      "uuid": "a6f2a970-9645-4ddb-be3e-0f6827d42117",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 1",
+      "x": 2.85,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "049ddc33-3018-4f22-89e6-5089d621373b",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 2",
+      "x": 2.85,
+      "z": 4.9,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "5d495913-bceb-4b7c-86fd-9ed39fa3ad93",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 3",
+      "x": 2.85,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "42059902-c78f-4645-8c48-36dbcae8b4dd",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 4",
+      "x": 2.85,
+      "z": 10,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "a04fad85-9e49-4147-ba2f-5b58929a49d1",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 5",
+      "x": 2.85,
+      "z": 11.1,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "af702971-1587-4346-b6df-1c7dbe9b0f60",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 6",
+      "x": 5.55,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "ef11954f-876b-4dbb-a9b9-0c7d7f4b1935",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 7",
+      "x": 5.55,
+      "z": 4.9,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "3627bd4a-f118-4823-9bcc-5a942db2cae6",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 8",
+      "x": 5.55,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "0159b076-1d15-4599-a0d2-f20de3791806",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 9",
+      "x": 5.55,
+      "z": 10,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "5cc983c6-171e-49c2-8a1c-eea2589eb57b",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 10",
+      "x": 5.55,
+      "z": 11.1,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "eafb62b3-706b-4b26-9a43-6061108e99d3",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 11",
+      "x": 8.25,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "1899cf82-a155-4266-9ca2-67097391fdc4",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 12",
+      "x": 8.25,
+      "z": 4.9,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "438cfb41-d0df-4eb2-b086-884e95083327",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 13",
+      "x": 8.25,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "c4b0c14e-6b9d-4ab9-b64c-f8da345c8c74",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 14",
+      "x": 8.25,
+      "z": 10,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "b6120660-8ab7-4d6e-9bf5-ba17d9644ff4",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 15",
+      "x": 8.25,
+      "z": 11.1,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "deae2421-c2af-4ba4-b78b-0ab0353448fb",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 16",
+      "x": 10.95,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "5b067273-990f-4ccd-b56e-af69606a8f00",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 17",
+      "x": 10.95,
+      "z": 4.9,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "131bc7b8-fd1b-4f15-a673-1e8275e78860",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 18",
+      "x": 10.95,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "92584012-36e6-4e1e-9adb-ce126d079b9e",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 19",
+      "x": 10.95,
+      "z": 10,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "0861c63e-a739-4056-9f7e-764bf62fa5c8",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 20",
+      "x": 10.95,
+      "z": 11.1,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "0131b6bb-8169-4b0e-b60f-c40a68d495bc",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 21",
+      "x": 13.65,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "c612f7bb-76b5-45fd-ba52-67232915748d",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 22",
+      "x": 13.65,
+      "z": 4.9,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "98c5d13b-8096-4cb5-bc64-fe236c04b37b",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 23",
+      "x": 13.65,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "3021cb08-16ca-4395-a113-1388964bace3",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 24",
+      "x": 13.65,
+      "z": 10,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "514d1147-119c-4de3-8d70-7abeb492dc6f",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 25",
+      "x": 13.65,
+      "z": 11.1,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "ba036117-0d26-4ef9-89f7-3a1208315721",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 26",
+      "x": 16.35,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "15f3a166-5483-4c56-9277-fad91474de36",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 27",
+      "x": 16.35,
+      "z": 4.9,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "2fb9dfe2-422a-4c8f-a390-08f8af90972a",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 28",
+      "x": 16.35,
+      "z": 6,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "78b2ebef-3c68-4cac-9977-c05f09ea174c",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 29",
+      "x": 16.35,
+      "z": 10,
+      "rotation": 180,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "8eddac37-067a-4251-b2a8-9f885a3319ab",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 30",
+      "x": 16.35,
+      "z": 11.1,
+      "rotation": 0,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "9bbeebbb-43f0-4888-b941-eaa18b377998",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 31",
+      "x": 29.1,
+      "z": 4,
+      "rotation": 270,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "b52108c0-fea8-404b-aa91-96254f856eca",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 32",
+      "x": 29.1,
+      "z": 6.7,
+      "rotation": 270,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "5370921f-531e-4ba2-bb0f-43d5f7677292",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 33",
+      "x": 29.1,
+      "z": 9.4,
+      "rotation": 270,
+      "width": 2.7,
+      "height": 6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "f92c3b72-3392-4138-8227-820317f953e2",
+      "type": "ws-workbench",
+      "name": "Stół warsztatowy 1",
+      "x": 3,
+      "z": 19.25,
+      "rotation": 180,
+      "width": 1.8,
+      "height": 0.9,
+      "depth": 0.8
+    },
+    {
+      "uuid": "cc5c51b2-8607-43a1-8b82-1c803defc84b",
+      "type": "ws-workbench",
+      "name": "Stół warsztatowy 2",
+      "x": 5,
+      "z": 19.25,
+      "rotation": 180,
+      "width": 1.8,
+      "height": 0.9,
+      "depth": 0.8
+    },
+    {
+      "uuid": "057429dd-fa85-402d-a2e5-74083bfbe574",
+      "type": "ws-workbench",
+      "name": "Stół warsztatowy 3",
+      "x": 7,
+      "z": 19.25,
+      "rotation": 180,
+      "width": 1.8,
+      "height": 0.9,
+      "depth": 0.8
+    },
+    {
+      "uuid": "91bda90a-7c3e-4c0f-81ff-f392b58847bf",
+      "type": "ws-tool-trolley",
+      "name": "Wózek narzędziowy 1",
+      "x": 9,
+      "z": 18.4,
+      "rotation": 0,
+      "width": 0.75,
+      "height": 0.95,
+      "depth": 0.47
+    },
+    {
+      "uuid": "606abc6a-5295-4fe1-be31-c166ccb4f348",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 1",
+      "x": 0.6,
+      "z": 13.5,
+      "rotation": 90,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "0df01eb6-ff3b-42f6-8a3f-762495e8c4a5",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 2",
+      "x": 0.6,
+      "z": 14.6,
+      "rotation": 90,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "3c3f5b54-86a8-4287-b6c9-6d03d4488d85",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 3",
+      "x": 0.6,
+      "z": 15.7,
+      "rotation": 90,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "936484e9-02cf-4fb6-b1cc-9ba2bfd0fede",
+      "type": "ws-cabinet",
+      "name": "Szafka warsztatowa 1",
+      "x": 0.6,
+      "z": 17.2,
+      "rotation": 90,
+      "width": 0.9,
+      "height": 1.95,
+      "depth": 0.5
+    },
+    {
+      "uuid": "98922746-f81c-46f3-a7f8-14caadc4d946",
+      "type": "table",
+      "name": "Stół 1",
+      "x": 24,
+      "z": 18.9,
+      "rotation": 180,
+      "width": 1.6,
+      "height": 0.75,
+      "depth": 0.9
+    },
+    {
+      "uuid": "4e8ea2af-2282-4aa2-933b-2f8fd4d98583",
+      "type": "chair",
+      "name": "Krzesło 1",
+      "x": 24,
+      "z": 18.05,
+      "rotation": 0,
+      "width": 0.45,
+      "height": 0.9,
+      "depth": 0.5
+    },
+    {
+      "uuid": "5bf1714b-ef77-412d-9a8e-735343a9672f",
+      "type": "chair",
+      "name": "Krzesło 2",
+      "x": 23.2,
+      "z": 18.05,
+      "rotation": 0,
+      "width": 0.45,
+      "height": 0.9,
+      "depth": 0.5
+    },
+    {
+      "uuid": "1d1bb5f6-0471-41be-aae6-4d18e59db546",
+      "type": "ws-cabinet",
+      "name": "Szafka warsztatowa 2",
+      "x": 22.37,
+      "z": 16.6,
+      "rotation": 90,
+      "width": 0.9,
+      "height": 1.95,
+      "depth": 0.5
+    },
+    {
+      "uuid": "feb21af8-7adc-4b6b-a297-0e224a4a89cf",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 4",
+      "x": 22.37,
+      "z": 18.6,
+      "rotation": 90,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "0f47d7d6-63de-48c1-9cd8-395fbdef97ba",
+      "type": "plant",
+      "name": "Kwiat 1",
+      "x": 25.5,
+      "z": 16,
+      "rotation": 0,
+      "width": 0.5,
+      "height": 1.2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "0557ad2f-9f55-44f4-b4de-509254846d19",
+      "type": "table",
+      "name": "Stół 2",
+      "x": 27.9,
+      "z": 17.45,
+      "rotation": 0,
+      "width": 1.6,
+      "height": 0.75,
+      "depth": 0.9
+    },
+    {
+      "uuid": "7a1bb401-1795-4ef9-bd01-cadbab517131",
+      "type": "chair",
+      "name": "Krzesło 3",
+      "x": 27.5,
+      "z": 16.7,
+      "rotation": 0,
+      "width": 0.45,
+      "height": 0.9,
+      "depth": 0.5
+    },
+    {
+      "uuid": "53b0a65e-9755-4fbe-87dd-95d9c278d1eb",
+      "type": "chair",
+      "name": "Krzesło 4",
+      "x": 28.3,
+      "z": 16.7,
+      "rotation": 0,
+      "width": 0.45,
+      "height": 0.9,
+      "depth": 0.5
+    },
+    {
+      "uuid": "a6010844-4297-4a7f-bc82-da84047a066d",
+      "type": "chair",
+      "name": "Krzesło 5",
+      "x": 27.5,
+      "z": 18.2,
+      "rotation": 180,
+      "width": 0.45,
+      "height": 0.9,
+      "depth": 0.5
+    },
+    {
+      "uuid": "dd3d81ca-ff56-496c-99ea-53ca221f70a5",
+      "type": "chair",
+      "name": "Krzesło 6",
+      "x": 28.3,
+      "z": 18.2,
+      "rotation": 180,
+      "width": 0.45,
+      "height": 0.9,
+      "depth": 0.5
+    },
+    {
+      "uuid": "c7d179a0-93c8-4720-8f13-7443dceb0c82",
+      "type": "fridge",
+      "name": "Lodówka 1",
+      "x": 29.35,
+      "z": 15.55,
+      "rotation": 270,
+      "width": 0.6,
+      "height": 1.85,
+      "depth": 0.65
+    },
+    {
+      "uuid": "454676ca-eade-4a5f-8644-7bcfb25f4248",
+      "type": "kitchen-cabinet",
+      "name": "Szafka kuchenna 1",
+      "x": 29.4,
+      "z": 16.2,
+      "rotation": 270,
+      "width": 0.6,
+      "height": 0.9,
+      "depth": 0.6
+    },
+    {
+      "uuid": "c1d7df15-9120-405e-a6ce-5a9b2ffeac96",
+      "type": "ws-clothing-locker",
+      "name": "Szafka ubraniowa 1",
+      "x": 26.33,
+      "z": 17.6,
+      "rotation": 90,
+      "width": 0.8,
+      "height": 1.8,
+      "depth": 0.5
+    },
+    {
+      "uuid": "82bc32c0-60d7-42d2-ad4d-803f51d9f76c",
+      "type": "ws-clothing-locker",
+      "name": "Szafka ubraniowa 2",
+      "x": 26.33,
+      "z": 18.4,
+      "rotation": 90,
+      "width": 0.8,
+      "height": 1.8,
+      "depth": 0.5
+    },
+    {
+      "uuid": "1be72844-c16f-4915-b631-f3fc333fd465",
+      "type": "ws-compartment-locker",
+      "name": "Szafka skrytkowa 1",
+      "x": 26.33,
+      "z": 19.25,
+      "rotation": 90,
+      "width": 0.9,
+      "height": 1.8,
+      "depth": 0.5
+    }
+  ],
+  "openings": [
+    {
+      "uuid": "c7e1c7ee-7108-47f5-b12e-6cc50144a6b0",
+      "type": "garage-door",
+      "name": "Brama załadunkowa 1",
+      "wall": "8a59a162-c05b-4fbb-80e8-02a7720768ee",
+      "offset": 21,
+      "width": 4,
+      "height": 4.5,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "b13eced2-b59e-471e-bdb3-339d7248f896",
+      "type": "garage-door",
+      "name": "Brama załadunkowa 2",
+      "wall": "8a59a162-c05b-4fbb-80e8-02a7720768ee",
+      "offset": 26,
+      "width": 4,
+      "height": 4.5,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "af33611f-ea98-436f-9bab-74d96d0a7e01",
+      "type": "door-entrance",
+      "name": "Wejście",
+      "wall": "dabc02e0-2483-4ae3-a0b6-0c202087ed87",
+      "offset": 10,
+      "width": 1.1,
+      "height": 2.1,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "2ebd4dd1-2c29-4b49-a495-93257c3ee824",
+      "type": "door-interior",
+      "name": "Drzwi do biura",
+      "wall": "fe15b1a6-ce16-44cb-91ea-9bc9ed2d81b4",
+      "offset": 2,
+      "width": 0.9,
+      "height": 2.05,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "b75168c1-145e-4c96-8449-53b9484bd1e1",
+      "type": "door-interior",
+      "name": "Drzwi do socjalu",
+      "wall": "017eca45-8d8b-4244-ac0e-eb767b97b11e",
+      "offset": 2,
+      "width": 0.9,
+      "height": 2.05,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "005d6ed2-8076-44f8-9fe9-bedb48be2e44",
+      "type": "window-double",
+      "name": "Okno biura",
+      "wall": "e02552fd-22f0-4bac-8f4e-542f53f2ef3e",
+      "offset": 2,
+      "width": 1.5,
+      "height": 1.4,
+      "depth": 0.09,
+      "sill": 0.9
+    },
+    {
+      "uuid": "cefe00f3-d38f-4a78-9392-997e428341bf",
+      "type": "window-double",
+      "name": "Okno socjalu",
+      "wall": "1b4c1599-0090-4a53-8222-f2d241b209f5",
+      "offset": 2,
+      "width": 1.5,
+      "height": 1.4,
+      "depth": 0.09,
+      "sill": 0.9
+    },
+    {
+      "uuid": "df2589b8-2458-4c2f-99ad-ce3f1fe66595",
+      "type": "window-panoramic",
+      "name": "Okno 1",
+      "wall": "8a59a162-c05b-4fbb-80e8-02a7720768ee",
+      "offset": 4,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "ed866c3f-db64-4973-9ed0-7392483d2e66",
+      "type": "window-panoramic",
+      "name": "Okno 2",
+      "wall": "8a59a162-c05b-4fbb-80e8-02a7720768ee",
+      "offset": 9,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "f3485364-884d-41b2-bf90-4af554215fb6",
+      "type": "window-panoramic",
+      "name": "Okno 3",
+      "wall": "8a59a162-c05b-4fbb-80e8-02a7720768ee",
+      "offset": 14,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "9ee82e72-2743-474a-aa0c-4aeaeb4f2e1f",
+      "type": "window-panoramic",
+      "name": "Okno 4",
+      "wall": "f961eeb7-107f-4153-9608-db5f6f8b7412",
+      "offset": 3.5,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "0b034642-302c-4362-8510-f37458c5bf8d",
+      "type": "window-panoramic",
+      "name": "Okno 5",
+      "wall": "f961eeb7-107f-4153-9608-db5f6f8b7412",
+      "offset": 7.5,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "98901f47-525b-4023-a9fd-44a75187ed38",
+      "type": "window-panoramic",
+      "name": "Okno 6",
+      "wall": "f961eeb7-107f-4153-9608-db5f6f8b7412",
+      "offset": 11.5,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "f060e196-410e-4c9b-b778-e241a6db6cc5",
+      "type": "window-panoramic",
+      "name": "Okno 7",
+      "wall": "0a1ce9e3-877f-409f-9778-5c726efdf7da",
+      "offset": 3,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "53c3ff8f-6cac-4962-91b1-79acac1c2c12",
+      "type": "window-panoramic",
+      "name": "Okno 8",
+      "wall": "0a1ce9e3-877f-409f-9778-5c726efdf7da",
+      "offset": 8,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "ef963147-be08-4259-8bf3-36365b7e2c8a",
+      "type": "window-panoramic",
+      "name": "Okno 9",
+      "wall": "0a1ce9e3-877f-409f-9778-5c726efdf7da",
+      "offset": 13,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    },
+    {
+      "uuid": "14eeab30-7755-4123-9b00-e696916c9391",
+      "type": "window-panoramic",
+      "name": "Okno 10",
+      "wall": "0a1ce9e3-877f-409f-9778-5c726efdf7da",
+      "offset": 17,
+      "width": 2.4,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 4.6
+    }
+  ],
+  "wallItems": [
+    {
+      "uuid": "ba248b48-7fba-4101-8104-2b4bdc228559",
+      "type": "tv",
+      "name": "Telewizor",
+      "wall": "017eca45-8d8b-4244-ac0e-eb767b97b11e",
+      "offset": 2,
+      "side": "left",
+      "elevation": 1.4,
+      "width": 1,
+      "height": 0.58,
+      "depth": 0.06
+    },
+    {
+      "uuid": "c4351cb1-43cd-4219-8b5e-5ad51fd20e83",
+      "type": "picture",
+      "name": "Plan magazynu",
+      "wall": "c5a9bfc9-4201-412f-8411-95a3e19a2d93",
+      "offset": 2.5,
+      "side": "right",
+      "elevation": 1.6,
+      "width": 0.8,
+      "height": 0.5,
+      "depth": 0.03
+    }
+  ]
+}

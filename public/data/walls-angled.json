@@ -1,0 +1,356 @@
+{
+  "name": "Ściany pod kątem",
+  "points": [
+    {
+      "id": "a1",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "id": "a2",
+      "x": 7,
+      "z": 0
+    },
+    {
+      "id": "a3",
+      "x": 9,
+      "z": 4
+    },
+    {
+      "id": "a4",
+      "x": 5.5,
+      "z": 8
+    },
+    {
+      "id": "a5",
+      "x": 0.5,
+      "z": 6.5
+    },
+    {
+      "id": "a6",
+      "x": 3.5,
+      "z": 0
+    },
+    {
+      "id": "a7",
+      "x": 3,
+      "z": 7.25
+    },
+    {
+      "id": "g1",
+      "x": 11,
+      "z": 6
+    },
+    {
+      "id": "g2",
+      "x": 11.5,
+      "z": 9
+    }
+  ],
+  "walls": [
+    {
+      "uuid": "18bbcaf0-67c4-5e35-a495-3042454ac3e3",
+      "name": "Północna (1)",
+      "points": [
+        "a1",
+        "a6"
+      ],
+      "thickness": 0.25,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "43da106a-a3c9-5626-9b4b-5762289dbae9",
+      "name": "Północna (2)",
+      "points": [
+        "a6",
+        "a2"
+      ],
+      "thickness": 0.25,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "fbb52f04-87f2-5938-b97e-0953c0e26eb1",
+      "name": "Północno-wschodnia",
+      "points": [
+        "a2",
+        "a3"
+      ],
+      "thickness": 0.4,
+      "height": 3,
+      "side": "external"
+    },
+    {
+      "uuid": "443fcdec-5a44-5c6d-8845-57e84b8466c4",
+      "name": "Południowo-wschodnia",
+      "points": [
+        "a3",
+        "a4"
+      ],
+      "thickness": 0.25,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "7c86fb97-f1fa-5c82-bce3-bf5b8bedf8cc",
+      "name": "Południowa (1)",
+      "points": [
+        "a4",
+        "a7"
+      ],
+      "thickness": 0.25,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "ad25f1a7-45e3-5e4e-80a8-6de4498a07d9",
+      "name": "Południowa (2)",
+      "points": [
+        "a7",
+        "a5"
+      ],
+      "thickness": 0.25,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "db2aaee9-6b0f-5270-af78-a9ad0602fb17",
+      "name": "Zachodnia",
+      "points": [
+        "a5",
+        "a1"
+      ],
+      "thickness": 0.4,
+      "height": 3,
+      "side": "external"
+    },
+    {
+      "uuid": "e3f684ad-dd62-5156-af45-3c3a6c28010f",
+      "name": "Skośna ścianka",
+      "points": [
+        "a6",
+        "a7"
+      ],
+      "thickness": 0.1,
+      "height": 3,
+      "side": "internal"
+    },
+    {
+      "uuid": "8c3b3282-32b1-51b7-8d47-076ef1278684",
+      "name": "Murek ogrodowy",
+      "points": [
+        "a3",
+        "g1",
+        "g2"
+      ],
+      "thickness": 0.2,
+      "height": 1.1,
+      "side": "internal"
+    }
+  ],
+  "rooms": [
+    {
+      "uuid": "5e53a008-fa2e-5e9b-81f9-edaffcfec303",
+      "name": "Pracownia",
+      "points": [
+        "a1",
+        "a6",
+        "a7",
+        "a5"
+      ]
+    },
+    {
+      "uuid": "40c9b54c-3d5f-5ac6-a659-ccf0c40ddd9b",
+      "name": "Salon",
+      "points": [
+        "a6",
+        "a2",
+        "a3",
+        "a4",
+        "a7"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "uuid": "590727d4-9a12-46e8-aab6-852d516d971c",
+      "points": [
+        "a1",
+        "a6"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "536ac96f-4c00-435c-9477-ac84fdb976ec",
+      "points": [
+        "a6",
+        "a2"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "4bb527a1-9184-4d45-bcb3-ddb07a6b6c96",
+      "points": [
+        "a2",
+        "a3"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "bf3c69ae-cb91-45e8-a1e6-21c2d3f4e502",
+      "points": [
+        "a3",
+        "a4"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "53102747-2ac9-4b03-9f63-403dd05b370a",
+      "points": [
+        "a4",
+        "a7"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "5ff706f3-cca7-49cc-811a-029083c696a7",
+      "points": [
+        "a7",
+        "a5"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "e83041b9-76f6-4b80-acbe-bd31c3362e84",
+      "points": [
+        "a5",
+        "a1"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "7f0d8ea7-2a49-403a-915c-804b4b6a6ae8",
+      "points": [
+        "a6",
+        "a7"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "c888f60b-a43c-41b0-a01a-37bdeb4ac432",
+      "points": [
+        "a3",
+        "g1"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "05723859-41bc-4c51-ae4d-ba61bd4ee78f",
+      "points": [
+        "g1",
+        "g2"
+      ],
+      "offset": -0.4
+    }
+  ],
+  "objects": [
+    {
+      "uuid": "e885e7f5-e208-4828-b9fa-78a6cfbab781",
+      "type": "table",
+      "name": "Biurko",
+      "x": 1.75,
+      "z": 1,
+      "rotation": 0,
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.75
+    },
+    {
+      "uuid": "b6c17ad8-a06f-498e-8e04-732e02b4e1c9",
+      "type": "chair",
+      "name": "Krzesło",
+      "x": 1.75,
+      "z": 1.75,
+      "rotation": 180,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    {
+      "uuid": "436ccafc-01c5-452d-b36b-28d8abbcbd34",
+      "type": "sofa",
+      "name": "Sofa",
+      "x": 5.2,
+      "z": 0.75,
+      "rotation": 0,
+      "width": 2,
+      "depth": 0.9,
+      "height": 0.85
+    },
+    {
+      "uuid": "5ce8758d-4ff2-424b-b879-fc07f45cd7be",
+      "type": "coffee-table",
+      "name": "Stolik",
+      "x": 5.2,
+      "z": 2,
+      "rotation": 0,
+      "width": 1,
+      "depth": 0.55,
+      "height": 0.45
+    }
+  ],
+  "openings": [
+    {
+      "uuid": "db65110f-2cbc-41a4-a2a9-44c001f0a8a6",
+      "type": "window-double",
+      "name": "Okno podwójne",
+      "wall": "18bbcaf0-67c4-5e35-a495-3042454ac3e3",
+      "offset": 1.75,
+      "width": 1.5,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "f44db2c1-54bd-4049-ade2-cd4a798166a0",
+      "type": "window-single",
+      "name": "Okno pojedyncze",
+      "wall": "43da106a-a3c9-5626-9b4b-5762289dbae9",
+      "offset": 1.75,
+      "width": 0.9,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "ce888bae-6b0f-4032-92d1-f8e95e2012be",
+      "type": "door-entrance",
+      "name": "Drzwi wejściowe",
+      "wall": "443fcdec-5a44-5c6d-8845-57e84b8466c4",
+      "offset": 2.66,
+      "width": 1,
+      "height": 2.1,
+      "sill": 0
+    },
+    {
+      "uuid": "d6f9ea89-b27b-4bc2-b46e-e8eb42a8ab02",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne",
+      "wall": "db2aaee9-6b0f-5270-af78-a9ad0602fb17",
+      "offset": 3.26,
+      "width": 2.4,
+      "height": 2.2,
+      "sill": 0.1
+    },
+    {
+      "uuid": "3fbe622f-ed80-40a5-9fc8-679770762d21",
+      "type": "door-interior",
+      "name": "Drzwi wewnętrzne",
+      "wall": "e3f684ad-dd62-5156-af45-3c3a6c28010f",
+      "offset": 3.6,
+      "width": 0.9,
+      "height": 2.05,
+      "sill": 0
+    }
+  ],
+  "wallItems": []
+}

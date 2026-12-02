@@ -1,0 +1,465 @@
+{
+  "name": "Dom w kształcie L z wykuszem",
+  "points": [
+    {
+      "id": "b1",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "id": "b2",
+      "x": 6,
+      "z": 0
+    },
+    {
+      "id": "b3",
+      "x": 6,
+      "z": 4
+    },
+    {
+      "id": "b4",
+      "x": 10,
+      "z": 4
+    },
+    {
+      "id": "b5",
+      "x": 10,
+      "z": 9
+    },
+    {
+      "id": "b6",
+      "x": 6,
+      "z": 9
+    },
+    {
+      "id": "b7",
+      "x": 5,
+      "z": 10
+    },
+    {
+      "id": "b8",
+      "x": 4,
+      "z": 10
+    },
+    {
+      "id": "b9",
+      "x": 3,
+      "z": 9
+    },
+    {
+      "id": "b10",
+      "x": 0,
+      "z": 9
+    },
+    {
+      "id": "b12",
+      "x": 0,
+      "z": 4
+    },
+    {
+      "id": "b13",
+      "x": 6,
+      "z": 6.5
+    }
+  ],
+  "walls": [
+    {
+      "uuid": "8b6926a2-2928-52d1-b2f3-b803a0d721b3",
+      "name": "Północna",
+      "points": [
+        "b1",
+        "b2"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "07dc2c79-138c-5617-a39a-b6f036b508ee",
+      "name": "Wschodnia skrzydła",
+      "points": [
+        "b2",
+        "b3"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "0bc812db-b321-5ca5-a114-ff596d0af388",
+      "name": "Północna salonu",
+      "points": [
+        "b3",
+        "b4"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "cbb6d412-28c9-5908-a136-0d9de431daac",
+      "name": "Wschodnia",
+      "points": [
+        "b4",
+        "b5"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "e5705665-addf-5144-bc75-6ee61274740e",
+      "name": "Południowa (1)",
+      "points": [
+        "b5",
+        "b6"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "2d3d62c5-d938-51ea-a3be-ba444c5a255b",
+      "name": "Wykusz",
+      "points": [
+        "b6",
+        "b7",
+        "b8",
+        "b9"
+      ],
+      "thickness": 0.25,
+      "height": 2.4,
+      "side": "external"
+    },
+    {
+      "uuid": "56a63284-a52d-5e59-8dbe-21ab029cac13",
+      "name": "Południowa (2)",
+      "points": [
+        "b9",
+        "b10"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "7793b4ad-8439-5647-a55d-c8dedf8a6d69",
+      "name": "Zachodnia (1)",
+      "points": [
+        "b10",
+        "b12"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "2b87b974-2daa-581a-8831-d0353f0ed38c",
+      "name": "Zachodnia (2)",
+      "points": [
+        "b12",
+        "b1"
+      ],
+      "thickness": 0.35,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "7786bfe6-de60-5d44-913c-daff15ddf0be",
+      "name": "Sypialnia | salon",
+      "points": [
+        "b12",
+        "b3"
+      ],
+      "thickness": 0.12,
+      "height": 2.8,
+      "side": "internal"
+    },
+    {
+      "uuid": "d4fa53c3-6d9c-5130-8541-2e944dc6f6c9",
+      "name": "Ścianka TV",
+      "points": [
+        "b3",
+        "b13"
+      ],
+      "thickness": 0.12,
+      "height": 2.2,
+      "side": "internal"
+    }
+  ],
+  "rooms": [
+    {
+      "uuid": "e7fb9cd8-56ec-5ac4-a90e-7009fa20f04b",
+      "name": "Sypialnia",
+      "points": [
+        "b1",
+        "b2",
+        "b3",
+        "b12"
+      ]
+    },
+    {
+      "uuid": "612df059-c284-5a20-85c7-cf28bd00152e",
+      "name": "Salon z wykuszem",
+      "points": [
+        "b12",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "uuid": "df3c4caa-6a17-4268-93c9-292626a1be7c",
+      "points": [
+        "b1",
+        "b2"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "f32209c5-a2c8-42cb-8458-4e5997900670",
+      "points": [
+        "b2",
+        "b3"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "8210978c-497e-4a74-9dc8-4b1b3980f8c0",
+      "points": [
+        "b3",
+        "b4"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "c113a4ee-6011-4908-9e77-e407577b0145",
+      "points": [
+        "b4",
+        "b5"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "9dce64de-557f-4380-8206-4ab057607284",
+      "points": [
+        "b5",
+        "b6"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "e5d01a1d-20a1-4d53-829c-ff761379007a",
+      "points": [
+        "b6",
+        "b7"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "68bcc8c3-7387-412a-b049-64eea8196b17",
+      "points": [
+        "b7",
+        "b8"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "41745ca1-6585-4819-98fc-92aa9fc11a78",
+      "points": [
+        "b8",
+        "b9"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "d5491b65-5f02-48fa-a74c-871c02662973",
+      "points": [
+        "b9",
+        "b10"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "32e451fd-b6bf-4f13-8d89-9e24166d3d26",
+      "points": [
+        "b10",
+        "b12"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "215498cd-144f-40bf-b9a0-6cd681783857",
+      "points": [
+        "b12",
+        "b1"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "64c46748-830b-4f8b-a60f-e30a1eb48614",
+      "points": [
+        "b12",
+        "b3"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "d6d5a653-3998-4509-8bd8-e3c32db476d5",
+      "points": [
+        "b3",
+        "b13"
+      ],
+      "offset": -0.4
+    }
+  ],
+  "objects": [
+    {
+      "uuid": "05b6b9f3-cb56-4711-9a26-ca8ae692c47b",
+      "type": "bed-double",
+      "name": "Łóżko podwójne",
+      "x": 3,
+      "z": 1.4,
+      "rotation": 0,
+      "width": 1.6,
+      "depth": 2,
+      "height": 1
+    },
+    {
+      "uuid": "00acab22-6edb-426d-9914-ac9b860ddd5a",
+      "type": "wardrobe",
+      "name": "Szafa",
+      "x": 5.35,
+      "z": 2.9,
+      "rotation": 270,
+      "width": 1.2,
+      "depth": 0.6,
+      "height": 2.1
+    },
+    {
+      "uuid": "b8b04bb7-adc3-4359-acfe-1c293cbad888",
+      "type": "sofa",
+      "name": "Sofa",
+      "x": 4.5,
+      "z": 8.2,
+      "rotation": 180,
+      "width": 2,
+      "depth": 0.9,
+      "height": 0.85
+    },
+    {
+      "uuid": "369f9f74-1a35-4b21-ae61-420b02598ad5",
+      "type": "coffee-table",
+      "name": "Stolik",
+      "x": 4.5,
+      "z": 7,
+      "rotation": 0,
+      "width": 1,
+      "depth": 0.55,
+      "height": 0.45
+    },
+    {
+      "uuid": "b4be4bb8-cd0f-416e-937d-958b51f894f8",
+      "type": "table",
+      "name": "Stół",
+      "x": 8.2,
+      "z": 6.2,
+      "rotation": 90,
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.75
+    },
+    {
+      "uuid": "4f1215f9-6d2c-4fc1-8431-2b71dd0675ed",
+      "type": "chair",
+      "name": "Krzesło 1",
+      "x": 7.45,
+      "z": 5.8,
+      "rotation": 90,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    {
+      "uuid": "6450e6ca-604f-4690-b8b8-a3d0570cceac",
+      "type": "chair",
+      "name": "Krzesło 2",
+      "x": 7.45,
+      "z": 6.6,
+      "rotation": 90,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    }
+  ],
+  "openings": [
+    {
+      "uuid": "a65841b2-107d-4fbf-8841-0961486c17d9",
+      "type": "window-double",
+      "name": "Okno podwójne",
+      "wall": "8b6926a2-2928-52d1-b2f3-b803a0d721b3",
+      "offset": 3,
+      "width": 1.5,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "13e1a7ce-26f4-4c2a-be75-34ed833f0a57",
+      "type": "window-single",
+      "name": "Okno pojedyncze",
+      "wall": "cbb6d412-28c9-5908-a136-0d9de431daac",
+      "offset": 2.5,
+      "width": 0.9,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "f61823bf-b186-448d-9dc7-fb3fd8e14050",
+      "type": "door-entrance",
+      "name": "Drzwi wejściowe",
+      "wall": "e5705665-addf-5144-bc75-6ee61274740e",
+      "offset": 2,
+      "width": 1,
+      "height": 2.1,
+      "sill": 0
+    },
+    {
+      "uuid": "5e058147-455c-4d18-903e-5398cdca2799",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne",
+      "wall": "7793b4ad-8439-5647-a55d-c8dedf8a6d69",
+      "offset": 2.5,
+      "width": 2.4,
+      "height": 2.2,
+      "sill": 0.1
+    },
+    {
+      "uuid": "593e9b70-0ade-44f5-9f75-a35cbe1c374b",
+      "type": "door-interior",
+      "name": "Drzwi wewnętrzne",
+      "wall": "7786bfe6-de60-5d44-913c-daff15ddf0be",
+      "offset": 4.5,
+      "width": 0.9,
+      "height": 2.05,
+      "sill": 0
+    },
+    {
+      "uuid": "3c9ba2a7-41d4-492d-9dde-a94e459f6473",
+      "type": "window-balcony",
+      "name": "Okno balkonowe",
+      "wall": "0bc812db-b321-5ca5-a114-ff596d0af388",
+      "offset": 2,
+      "width": 0.9,
+      "height": 2.2,
+      "sill": 0
+    }
+  ],
+  "wallItems": []
+}

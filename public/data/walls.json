@@ -1,0 +1,761 @@
+{
+  "name": "Dom parterowy",
+  "points": [
+    {
+      "id": "p1",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "id": "p2",
+      "x": 4,
+      "z": 0
+    },
+    {
+      "id": "p3",
+      "x": 8.6,
+      "z": 0
+    },
+    {
+      "id": "p4",
+      "x": 8.6,
+      "z": 2.8
+    },
+    {
+      "id": "p5",
+      "x": 8.6,
+      "z": 4.8
+    },
+    {
+      "id": "p6",
+      "x": 8.6,
+      "z": 7.2
+    },
+    {
+      "id": "p7",
+      "x": 8.6,
+      "z": 10.6
+    },
+    {
+      "id": "p8",
+      "x": 0,
+      "z": 10.6
+    },
+    {
+      "id": "p9",
+      "x": 0,
+      "z": 4.3
+    },
+    {
+      "id": "p10",
+      "x": 4,
+      "z": 2.8
+    },
+    {
+      "id": "p11",
+      "x": 4,
+      "z": 4.3
+    },
+    {
+      "id": "p12",
+      "x": 5.6,
+      "z": 2.8
+    },
+    {
+      "id": "p13",
+      "x": 5.6,
+      "z": 4.8
+    },
+    {
+      "id": "p14",
+      "x": 5.6,
+      "z": 7.2
+    }
+  ],
+  "walls": [
+    {
+      "uuid": "3e5062a9-5785-5e24-b1e7-2f44e7a31b9e",
+      "name": "Zewn. północna (1)",
+      "points": [
+        "p1",
+        "p2"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "710d3edf-356b-51cd-a669-cd386bb1f630",
+      "name": "Zewn. północna (2)",
+      "points": [
+        "p2",
+        "p3"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "c18564a4-5436-53db-9e22-520a8cf2600d",
+      "name": "Zewn. wschodnia (1)",
+      "points": [
+        "p3",
+        "p4"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "44f0ef38-3ea5-5fd1-a76f-b6419d3af79b",
+      "name": "Zewn. wschodnia (2)",
+      "points": [
+        "p4",
+        "p5"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "e52f5e8e-7d5e-5874-8eaf-160154fa29e5",
+      "name": "Zewn. wschodnia (3)",
+      "points": [
+        "p5",
+        "p6"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "fe8d4291-20ce-5742-a722-4c7c83232a6f",
+      "name": "Zewn. wschodnia (4)",
+      "points": [
+        "p6",
+        "p7"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "95d76b16-f0aa-5130-9afe-835d0da4db7a",
+      "name": "Zewn. południowa",
+      "points": [
+        "p7",
+        "p8"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "976e76c8-64f0-5e93-bda4-b11bc86c3070",
+      "name": "Zewn. zachodnia (1)",
+      "points": [
+        "p8",
+        "p9"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "3d22c62f-b5b2-5286-bcac-a45af3b3b30e",
+      "name": "Zewn. zachodnia (2)",
+      "points": [
+        "p9",
+        "p1"
+      ],
+      "thickness": 0.3,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "f0e04700-c430-5f5c-b089-c8c0d7157269",
+      "name": "Pokój 1 | Pokój 2",
+      "points": [
+        "p2",
+        "p10",
+        "p11"
+      ],
+      "thickness": 0.12,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "1df69b87-2877-5223-975a-c244ca2d4515",
+      "name": "Pokój 1 | salon",
+      "points": [
+        "p9",
+        "p11"
+      ],
+      "thickness": 0.12,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "c91c6dd2-a5a7-5577-a54f-0b3c2512795f",
+      "name": "Pokój 2 | hol (1)",
+      "points": [
+        "p10",
+        "p12"
+      ],
+      "thickness": 0.12,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "a2a57663-6c7e-563c-a74a-16b32ac3707b",
+      "name": "Pokój 2 | łazienka",
+      "points": [
+        "p12",
+        "p4"
+      ],
+      "thickness": 0.12,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "bf731023-5a8d-5eec-8dfa-86d53e1477cc",
+      "name": "Łazienka/Wiatrołap | hol",
+      "points": [
+        "p12",
+        "p13",
+        "p14"
+      ],
+      "thickness": 0.12,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "f1b96ae6-2582-50e4-b6cf-c64bd0333d48",
+      "name": "Łazienka | Wiatrołap",
+      "points": [
+        "p13",
+        "p5"
+      ],
+      "thickness": 0.146,
+      "height": 2.7,
+      "side": "internal"
+    },
+    {
+      "uuid": "608b1086-4564-5dcc-82d4-ec114e3b365d",
+      "name": "Wiatrołap | salon",
+      "points": [
+        "p14",
+        "p6"
+      ],
+      "thickness": 0.12,
+      "height": 2.7,
+      "side": "internal"
+    }
+  ],
+  "rooms": [
+    {
+      "uuid": "d9f78812-6c0f-5783-9940-d9656da5d453",
+      "name": "Pokój 1",
+      "points": [
+        "p1",
+        "p2",
+        "p10",
+        "p11",
+        "p9"
+      ],
+      "floor": "oak-natural"
+    },
+    {
+      "uuid": "3be5e6e4-b9fc-5dbe-b1f8-6da7c1beda39",
+      "name": "Pokój 2",
+      "points": [
+        "p2",
+        "p3",
+        "p4",
+        "p12",
+        "p10"
+      ],
+      "floor": "oak-white"
+    },
+    {
+      "uuid": "0980d439-591b-5413-8661-1d9d79034a34",
+      "name": "Łazienka",
+      "points": [
+        "p12",
+        "p4",
+        "p5",
+        "p13"
+      ],
+      "floor": "tile-marble"
+    },
+    {
+      "uuid": "5a96ac1d-5211-567a-87cd-dfce09ff1220",
+      "name": "Wiatrołap",
+      "points": [
+        "p13",
+        "p5",
+        "p6",
+        "p14"
+      ],
+      "floor": "tile-concrete"
+    },
+    {
+      "uuid": "254a2158-6a9f-569f-9329-4decfd966019",
+      "name": "Salon z holem",
+      "points": [
+        "p9",
+        "p11",
+        "p10",
+        "p12",
+        "p13",
+        "p14",
+        "p6",
+        "p7",
+        "p8"
+      ],
+      "floor": "oak-grey-wide"
+    }
+  ],
+  "dimensions": [
+    {
+      "uuid": "83bd20b4-82d7-4757-858a-13619383472f",
+      "points": [
+        "p1",
+        "p2"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "ce45b2a9-46a9-4cc3-955c-1aa0ad16f0b0",
+      "points": [
+        "p2",
+        "p3"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "cbcc6de3-58b5-44d9-aa5c-2fd2fdc459bf",
+      "points": [
+        "p3",
+        "p4"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "3d04f0be-a05f-4dac-9cfd-751e7b924f6e",
+      "points": [
+        "p4",
+        "p5"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "8ffaf39e-851d-4a06-9aae-469d87c9ea15",
+      "points": [
+        "p5",
+        "p6"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "cdf6c0e1-b1ed-4bfe-ac3b-bdb8b824a1e6",
+      "points": [
+        "p6",
+        "p7"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "1eea1c62-d2f6-46e0-839c-46dc36c78987",
+      "points": [
+        "p7",
+        "p8"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "5870565c-a804-4e80-8f38-bd722a1abbb8",
+      "points": [
+        "p8",
+        "p9"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "98ff8102-cb46-40b4-aa59-20259b515124",
+      "points": [
+        "p9",
+        "p1"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "993e8cd6-0e6f-45a8-88dd-7bf6db365b48",
+      "points": [
+        "p2",
+        "p10"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "bfbf6b5f-f67c-4187-bc72-49b80ad1d181",
+      "points": [
+        "p10",
+        "p11"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "f0a580c4-4bce-400e-84fe-be3f5b33e242",
+      "points": [
+        "p9",
+        "p11"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "60cac201-5ea8-4767-a1ed-813dba281068",
+      "points": [
+        "p10",
+        "p12"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "0931d27a-a117-4da1-b9fb-cfcac2050126",
+      "points": [
+        "p12",
+        "p4"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "17cfd5ec-f6dc-4295-9ea6-a8e4236a137a",
+      "points": [
+        "p12",
+        "p13"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "d481c4c9-bd8e-40af-98fa-d26075b06ec3",
+      "points": [
+        "p13",
+        "p14"
+      ],
+      "offset": -0.4
+    },
+    {
+      "uuid": "31ecb12c-c274-4b63-92db-91e502b0969e",
+      "points": [
+        "p13",
+        "p5"
+      ],
+      "offset": 0.4
+    },
+    {
+      "uuid": "bdd61cb1-d942-4405-a233-730168fa2164",
+      "points": [
+        "p14",
+        "p6"
+      ],
+      "offset": 0.4
+    }
+  ],
+  "objects": [
+    {
+      "uuid": "d3e41864-e576-4144-90fe-8bfee8746453",
+      "type": "bed-double",
+      "name": "Łóżko podwójne",
+      "x": 2,
+      "z": 1.35,
+      "rotation": 0,
+      "width": 1.6,
+      "depth": 2,
+      "height": 1
+    },
+    {
+      "uuid": "bfc05833-f89f-49de-9163-28c79e5ed224",
+      "type": "wardrobe",
+      "name": "Szafa (pokój 1)",
+      "x": 0.6,
+      "z": 3.4,
+      "rotation": 90,
+      "width": 1.2,
+      "depth": 0.6,
+      "height": 2.1
+    },
+    {
+      "uuid": "68a3ff10-e829-47ed-820a-5a7286f4469a",
+      "type": "bed-single",
+      "name": "Łóżko małe",
+      "x": 7.7,
+      "z": 1.35,
+      "rotation": 0,
+      "width": 0.9,
+      "depth": 2,
+      "height": 0.9
+    },
+    {
+      "uuid": "60e799d3-79d4-4a44-ad45-57c03d249490",
+      "type": "wardrobe",
+      "name": "Szafa (pokój 2)",
+      "x": 5,
+      "z": 0.6,
+      "rotation": 0,
+      "width": 1.2,
+      "depth": 0.6,
+      "height": 2.1
+    },
+    {
+      "uuid": "222c59e4-7390-4e11-9ef3-faf2d39c1165",
+      "type": "shower",
+      "name": "Prysznic",
+      "x": 7.85,
+      "z": 3.4,
+      "rotation": 270,
+      "width": 0.9,
+      "depth": 0.9,
+      "height": 2
+    },
+    {
+      "uuid": "013ba85f-4ae7-47ca-8ad5-52ef312c10b2",
+      "type": "sofa",
+      "name": "Sofa",
+      "x": 2.6,
+      "z": 9.85,
+      "rotation": 180,
+      "width": 2,
+      "depth": 0.9,
+      "height": 0.85
+    },
+    {
+      "uuid": "8f88924a-7fe5-47fb-9c36-0c94f851b853",
+      "type": "coffee-table",
+      "name": "Stolik",
+      "x": 2.6,
+      "z": 8.7,
+      "rotation": 0,
+      "width": 1,
+      "depth": 0.55,
+      "height": 0.45
+    },
+    {
+      "uuid": "d295f2ea-f2c6-4580-b1f0-4201fc98c0ef",
+      "type": "table",
+      "name": "Stół",
+      "x": 6.6,
+      "z": 8.9,
+      "rotation": 0,
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.75
+    },
+    {
+      "uuid": "39f1af48-678f-4beb-940f-d1bbd84d74c5",
+      "type": "chair",
+      "name": "Krzesło 1",
+      "x": 6.2,
+      "z": 8.15,
+      "rotation": 0,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    {
+      "uuid": "d635ccdb-cb1b-44d0-8cc0-d776894a5864",
+      "type": "chair",
+      "name": "Krzesło 2",
+      "x": 7,
+      "z": 8.15,
+      "rotation": 0,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    {
+      "uuid": "08193413-66b0-4789-a83e-1fe89dc15b41",
+      "type": "chair",
+      "name": "Krzesło 3",
+      "x": 6.2,
+      "z": 9.65,
+      "rotation": 180,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    {
+      "uuid": "aa42b265-c462-4885-b417-0a54faab511c",
+      "type": "chair",
+      "name": "Krzesło 4",
+      "x": 7,
+      "z": 9.65,
+      "rotation": 180,
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    }
+  ],
+  "openings": [
+    {
+      "uuid": "1ff9ab0b-7517-4c05-ab84-701d593e33e5",
+      "type": "window-double",
+      "name": "Okno podwójne",
+      "wall": "3e5062a9-5785-5e24-b1e7-2f44e7a31b9e",
+      "offset": 2,
+      "width": 1.5,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "5364007e-ca2c-4174-84f4-66230699a0f5",
+      "type": "window-double",
+      "name": "Okno podwójne",
+      "wall": "710d3edf-356b-51cd-a669-cd386bb1f630",
+      "offset": 2.3,
+      "width": 1.5,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "406f56f0-dd07-48c5-a523-e96547af3ab8",
+      "type": "door-entrance",
+      "name": "Drzwi wejściowe",
+      "wall": "e52f5e8e-7d5e-5874-8eaf-160154fa29e5",
+      "offset": 1.2,
+      "width": 1,
+      "height": 2.1,
+      "sill": 0
+    },
+    {
+      "uuid": "0118c02a-1790-4f4a-81c1-2d5978912931",
+      "type": "window-panoramic",
+      "name": "Okno panoramiczne",
+      "wall": "95d76b16-f0aa-5130-9afe-835d0da4db7a",
+      "offset": 2.6,
+      "width": 2.4,
+      "height": 2.2,
+      "sill": 0.1
+    },
+    {
+      "uuid": "6cb58158-4fce-40fe-8627-49cb0067bdce",
+      "type": "window-balcony",
+      "name": "Okno balkonowe",
+      "wall": "95d76b16-f0aa-5130-9afe-835d0da4db7a",
+      "offset": 5.2,
+      "width": 0.9,
+      "height": 2.2,
+      "sill": 0
+    },
+    {
+      "uuid": "571aaa2e-c606-4e4f-a5df-b0071bcff0be",
+      "type": "window-single",
+      "name": "Okno pojedyncze",
+      "wall": "976e76c8-64f0-5e93-bda4-b11bc86c3070",
+      "offset": 3.2,
+      "width": 0.9,
+      "height": 1.4,
+      "sill": 0.9
+    },
+    {
+      "uuid": "0bf88958-9345-4264-a8bd-371967e48e92",
+      "type": "door-interior",
+      "name": "Drzwi wewnętrzne",
+      "wall": "1df69b87-2877-5223-975a-c244ca2d4515",
+      "offset": 3.2,
+      "width": 0.9,
+      "height": 2.05,
+      "sill": 0
+    },
+    {
+      "uuid": "4385bfba-d6c2-4025-b2b4-8a1513d64086",
+      "type": "door-interior",
+      "name": "Drzwi wewnętrzne",
+      "wall": "c91c6dd2-a5a7-5577-a54f-0b3c2512795f",
+      "offset": 0.8,
+      "width": 0.9,
+      "height": 2.05,
+      "sill": 0
+    },
+    {
+      "uuid": "855b31a0-1ca3-4137-b8a7-ed3877b978e9",
+      "type": "passage",
+      "name": "Przejście",
+      "wall": "608b1086-4564-5dcc-82d4-ec114e3b365d",
+      "offset": 1.5,
+      "width": 1,
+      "height": 2.1,
+      "sill": 0
+    },
+    {
+      "uuid": "8ac92214-7f35-4e48-b9ad-f344e919abd3",
+      "type": "door-interior",
+      "name": "Drzwi wewnętrzne",
+      "wall": "f1b96ae6-2582-50e4-b6cf-c64bd0333d48",
+      "offset": 1.5,
+      "width": 0.9,
+      "height": 2.05,
+      "sill": 0
+    },
+    {
+      "uuid": "ed96a953-e438-48bb-a338-a3364ddf3a06",
+      "type": "window-single",
+      "name": "Okno pojedyncze",
+      "wall": "c18564a4-5436-53db-9e22-520a8cf2600d",
+      "offset": 1.4,
+      "width": 0.9,
+      "height": 1.4,
+      "sill": 0.9
+    }
+  ],
+  "wallItems": [
+    {
+      "uuid": "69bb3a43-34c0-4b5c-aab8-d40856aabf78",
+      "type": "tv",
+      "name": "Telewizor",
+      "wall": "1df69b87-2877-5223-975a-c244ca2d4515",
+      "offset": 1.6,
+      "side": "left",
+      "elevation": 0.95,
+      "width": 1.25,
+      "height": 0.72,
+      "depth": 0.06
+    },
+    {
+      "uuid": "f49862df-1ab9-49b4-b78a-26107c00abc5",
+      "type": "curtain",
+      "name": "Zasłona",
+      "wall": "95d76b16-f0aa-5130-9afe-835d0da4db7a",
+      "offset": 2.6,
+      "side": "left",
+      "elevation": 0.05,
+      "width": 3,
+      "height": 2.45,
+      "depth": 0.14
+    },
+    {
+      "uuid": "8e00d113-7b5c-4f27-813e-da5742c61327",
+      "type": "sheer",
+      "name": "Firana",
+      "wall": "95d76b16-f0aa-5130-9afe-835d0da4db7a",
+      "offset": 2.6,
+      "side": "left",
+      "elevation": 0.05,
+      "width": 2.6,
+      "height": 2.45,
+      "depth": 0.1
+    },
+    {
+      "uuid": "1410cdad-5f52-4b5e-9bf6-3a3ce3d83fe1",
+      "type": "picture",
+      "name": "Obraz",
+      "wall": "976e76c8-64f0-5e93-bda4-b11bc86c3070",
+      "offset": 1.5,
+      "side": "left",
+      "elevation": 1.3,
+      "width": 0.7,
+      "height": 0.5,
+      "depth": 0.03
+    }
+  ]
+}

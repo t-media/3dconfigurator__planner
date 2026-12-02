@@ -1,0 +1,509 @@
+{
+  "name": "Warsztat",
+  "points": [
+    {
+      "id": "p1",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "id": "p2",
+      "x": 10,
+      "z": 0
+    },
+    {
+      "id": "p3",
+      "x": 14,
+      "z": 0
+    },
+    {
+      "id": "p4",
+      "x": 14,
+      "z": 5
+    },
+    {
+      "id": "p5",
+      "x": 14,
+      "z": 10
+    },
+    {
+      "id": "p6",
+      "x": 10,
+      "z": 10
+    },
+    {
+      "id": "p7",
+      "x": 0,
+      "z": 10
+    },
+    {
+      "id": "p8",
+      "x": 10,
+      "z": 5
+    }
+  ],
+  "walls": [
+    {
+      "uuid": "d9f23463-0079-4944-b313-781fe895e491",
+      "name": "Północna – warsztat",
+      "points": [
+        "p1",
+        "p2"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "bded6b21-d808-45ce-b5e5-d31d9f502e9f",
+      "name": "Północna – magazynek",
+      "points": [
+        "p2",
+        "p3"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "8816113d-61be-4025-b639-a9071e04c13c",
+      "name": "Wschodnia – magazynek",
+      "points": [
+        "p3",
+        "p4"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "928ae8da-976f-43fe-ae10-ac634a3621ea",
+      "name": "Wschodnia – szatnia",
+      "points": [
+        "p4",
+        "p5"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "419987b5-8ebe-4237-a61d-e310857196ca",
+      "name": "Południowa – szatnia",
+      "points": [
+        "p5",
+        "p6"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "75ed7289-00ca-45e2-89aa-e9bf73dc7114",
+      "name": "Południowa (brama)",
+      "points": [
+        "p6",
+        "p7"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "6c2895c5-dd16-411f-9604-b8494de80890",
+      "name": "Zachodnia",
+      "points": [
+        "p7",
+        "p1"
+      ],
+      "thickness": 0.3,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "462fc349-a483-4622-ae87-9ca0955fa3a2",
+      "name": "Warsztat | magazynek",
+      "points": [
+        "p2",
+        "p8"
+      ],
+      "thickness": 0.12,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "d25a51c9-ef33-4fc4-9bf9-5341a1f640a4",
+      "name": "Warsztat | szatnia",
+      "points": [
+        "p8",
+        "p6"
+      ],
+      "thickness": 0.12,
+      "height": 4,
+      "side": "internal"
+    },
+    {
+      "uuid": "183a4530-ab58-4fae-b7cc-9b0d0df5b05e",
+      "name": "Magazynek | szatnia",
+      "points": [
+        "p8",
+        "p4"
+      ],
+      "thickness": 0.12,
+      "height": 4,
+      "side": "internal"
+    }
+  ],
+  "rooms": [
+    {
+      "uuid": "80018353-da3d-48f0-8cfc-a1e39d98d3ab",
+      "name": "Warsztat",
+      "points": [
+        "p1",
+        "p2",
+        "p8",
+        "p6",
+        "p7"
+      ],
+      "floor": "concrete-floor"
+    },
+    {
+      "uuid": "fcad9ed2-9af0-4e2c-9318-bb441c334069",
+      "name": "Magazynek",
+      "points": [
+        "p2",
+        "p3",
+        "p4",
+        "p8"
+      ],
+      "floor": "concrete-floor"
+    },
+    {
+      "uuid": "4e08dd63-ae5a-4147-be6d-750848091e81",
+      "name": "Szatnia",
+      "points": [
+        "p8",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "floor": "tile-white-gres"
+    }
+  ],
+  "dimensions": [],
+  "objects": [
+    {
+      "uuid": "7ef47acd-ec80-4c3a-9c3a-bc7d5c7f263e",
+      "type": "ws-workbench",
+      "name": "Stół warsztatowy 1",
+      "x": 2,
+      "z": 0.72,
+      "rotation": 0,
+      "width": 1.8,
+      "height": 0.9,
+      "depth": 0.8
+    },
+    {
+      "uuid": "dc4d66a8-497e-42d1-9c17-7c223be8759f",
+      "type": "ws-workbench",
+      "name": "Stół warsztatowy 2",
+      "x": 4,
+      "z": 0.72,
+      "rotation": 0,
+      "width": 1.8,
+      "height": 0.9,
+      "depth": 0.8
+    },
+    {
+      "uuid": "02428bde-1c3a-4029-aed2-1b868efb765c",
+      "type": "ws-cabinet",
+      "name": "Szafka warsztatowa 1",
+      "x": 6,
+      "z": 0.57,
+      "rotation": 0,
+      "width": 0.9,
+      "height": 1.95,
+      "depth": 0.5
+    },
+    {
+      "uuid": "667ba2f0-faea-49d4-975d-2800f17407df",
+      "type": "ws-cabinet",
+      "name": "Szafka warsztatowa 2",
+      "x": 7,
+      "z": 0.57,
+      "rotation": 0,
+      "width": 0.9,
+      "height": 1.95,
+      "depth": 0.5
+    },
+    {
+      "uuid": "ac6d7a4a-114d-41b4-85a6-8d4bca154130",
+      "type": "ws-tool-trolley",
+      "name": "Wózek narzędziowy 1",
+      "x": 2.2,
+      "z": 2.1,
+      "rotation": 0,
+      "width": 0.75,
+      "height": 0.95,
+      "depth": 0.47
+    },
+    {
+      "uuid": "284653f3-4663-4b9e-9b1d-7d23c0a722ac",
+      "type": "ws-tool-trolley",
+      "name": "Wózek narzędziowy 2",
+      "x": 7.4,
+      "z": 4.4,
+      "rotation": 270,
+      "width": 0.75,
+      "height": 0.95,
+      "depth": 0.47
+    },
+    {
+      "uuid": "091e1e34-bd08-4651-9a70-fbcb1f28e2a5",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 1",
+      "x": 0.9,
+      "z": 6,
+      "rotation": 90,
+      "width": 2.7,
+      "height": 3,
+      "depth": 1.1
+    },
+    {
+      "uuid": "70c0159b-ceb6-453d-ace4-b8f430dc81a7",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 1",
+      "x": 0.6,
+      "z": 8.3,
+      "rotation": 90,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "e0a525c5-ca6f-4dac-abe4-c07ccfe7a9d0",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 2",
+      "x": 9,
+      "z": 9.4,
+      "rotation": 180,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "ac37c43d-13fd-4c7a-9d0a-97e47cd4a28c",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 3",
+      "x": 13.43,
+      "z": 1,
+      "rotation": 270,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "4033d20b-94e8-4aaa-a6dd-8a06f8bf6dc9",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 4",
+      "x": 13.43,
+      "z": 2.1,
+      "rotation": 270,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "8719d2e8-51e8-4446-aaae-48290ee0c3d2",
+      "type": "ws-shelf-rack",
+      "name": "Regał półkowy 5",
+      "x": 13.43,
+      "z": 3.2,
+      "rotation": 270,
+      "width": 1,
+      "height": 2,
+      "depth": 0.5
+    },
+    {
+      "uuid": "200717c2-9b07-4db1-872f-a1775f5c9561",
+      "type": "ws-pallet-rack",
+      "name": "Regał paletowy 2",
+      "x": 11.6,
+      "z": 0.9,
+      "rotation": 0,
+      "width": 2.4,
+      "height": 2.6,
+      "depth": 1.1
+    },
+    {
+      "uuid": "8c11c5ea-50eb-4415-a6d0-5cdcb94b5430",
+      "type": "ws-cabinet",
+      "name": "Szafka warsztatowa 3",
+      "x": 10.37,
+      "z": 2,
+      "rotation": 90,
+      "width": 0.9,
+      "height": 1.95,
+      "depth": 0.5
+    },
+    {
+      "uuid": "f696a5e6-e72c-487c-98a8-69c205f9496f",
+      "type": "ws-clothing-locker",
+      "name": "Szafka ubraniowa 1",
+      "x": 13.43,
+      "z": 5.8,
+      "rotation": 270,
+      "width": 0.8,
+      "height": 1.8,
+      "depth": 0.5
+    },
+    {
+      "uuid": "cd7f0ced-25a7-4393-89d4-87861cf90565",
+      "type": "ws-clothing-locker",
+      "name": "Szafka ubraniowa 2",
+      "x": 13.43,
+      "z": 6.6,
+      "rotation": 270,
+      "width": 0.8,
+      "height": 1.8,
+      "depth": 0.5
+    },
+    {
+      "uuid": "178b043c-dad1-4c9d-8b32-650cc023e4ac",
+      "type": "ws-compartment-locker",
+      "name": "Szafka skrytkowa 1",
+      "x": 13.43,
+      "z": 7.45,
+      "rotation": 270,
+      "width": 0.9,
+      "height": 1.8,
+      "depth": 0.5
+    },
+    {
+      "uuid": "fdc33f35-5429-4428-a608-bb8fbe2f2862",
+      "type": "shower",
+      "name": "Prysznic 1",
+      "x": 13.2,
+      "z": 9.2,
+      "rotation": 180,
+      "width": 0.9,
+      "height": 2,
+      "depth": 0.9
+    },
+    {
+      "uuid": "17054d3f-c0cc-4c7d-858f-2892d199d81f",
+      "type": "vanity-cabinet",
+      "name": "Szafka z umywalką 1",
+      "x": 11.4,
+      "z": 9.43,
+      "rotation": 180,
+      "width": 0.8,
+      "height": 0.85,
+      "depth": 0.5
+    }
+  ],
+  "openings": [
+    {
+      "uuid": "34e5e517-3df8-4aed-944a-6f4802b4e386",
+      "type": "garage-door",
+      "name": "Brama wjazdowa",
+      "wall": "75ed7289-00ca-45e2-89aa-e9bf73dc7114",
+      "offset": 5,
+      "width": 3.5,
+      "height": 3.2,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "162b3f20-273a-41fc-aa18-e7d4edeb2cfd",
+      "type": "door-entrance",
+      "name": "Wejście",
+      "wall": "75ed7289-00ca-45e2-89aa-e9bf73dc7114",
+      "offset": 8.6,
+      "width": 1,
+      "height": 2.1,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "4eeac175-e5a3-487b-8f5c-3192e7e2f0ae",
+      "type": "window-double",
+      "name": "Okno 1",
+      "wall": "d9f23463-0079-4944-b313-781fe895e491",
+      "offset": 2.5,
+      "width": 1.5,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 1.4
+    },
+    {
+      "uuid": "ea05dfb4-1b52-43f9-8539-749ba48b0d55",
+      "type": "window-double",
+      "name": "Okno 2",
+      "wall": "d9f23463-0079-4944-b313-781fe895e491",
+      "offset": 7.5,
+      "width": 1.5,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 1.4
+    },
+    {
+      "uuid": "c1672131-badb-40a7-99f3-fa45c9aed744",
+      "type": "window-double",
+      "name": "Okno 3",
+      "wall": "6c2895c5-dd16-411f-9604-b8494de80890",
+      "offset": 8.5,
+      "width": 1.5,
+      "height": 1.2,
+      "depth": 0.09,
+      "sill": 1.4
+    },
+    {
+      "uuid": "b7fdd12d-da1c-4a56-9026-17610408b173",
+      "type": "window-single",
+      "name": "Okno magazynku",
+      "wall": "bded6b21-d808-45ce-b5e5-d31d9f502e9f",
+      "offset": 2,
+      "width": 0.9,
+      "height": 1,
+      "depth": 0.09,
+      "sill": 1.6
+    },
+    {
+      "uuid": "fa00db56-b44c-49eb-88f4-d6f7b9b0a9bb",
+      "type": "door-interior",
+      "name": "Drzwi do magazynku",
+      "wall": "462fc349-a483-4622-ae87-9ca0955fa3a2",
+      "offset": 3.5,
+      "width": 1,
+      "height": 2.05,
+      "depth": 0.1,
+      "sill": 0
+    },
+    {
+      "uuid": "5ff65501-e978-4c7e-a68c-e629bbe049ca",
+      "type": "door-interior",
+      "name": "Drzwi do szatni",
+      "wall": "d25a51c9-ef33-4fc4-9bf9-5341a1f640a4",
+      "offset": 1.2,
+      "width": 0.9,
+      "height": 2.05,
+      "depth": 0.1,
+      "sill": 0
+    }
+  ],
+  "wallItems": [
+    {
+      "uuid": "30ba6437-300d-43eb-8d45-ea53cb4b4c60",
+      "type": "picture",
+      "name": "Tablica narzędziowa",
+      "wall": "6c2895c5-dd16-411f-9604-b8494de80890",
+      "offset": 7,
+      "side": "left",
+      "elevation": 1.6,
+      "width": 0.9,
+      "height": 0.6,
+      "depth": 0.03
+    }
+  ]
+}
