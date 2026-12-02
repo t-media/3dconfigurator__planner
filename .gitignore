@@ -4,11 +4,10 @@ node_modules/
 # system
 .DS_Store
 
-# wynik builda (npm run dev / prod) – generowany z resources/ i public/index.html
-# (public/js/app.js jest w repozytorium)
+# wynik builda (npm run dev / prod) – generowany z resources/ i public/index.html.
+# public/js/app.js, public/models/ i public/demo/ SĄ w repozytorium (wdrożenie z gita bez builda na serwerze) –
+# po zmianach w resources/ lub public/index.html przebuduj i dodaj je do commita.
 public/mix-manifest.json
-public/models/
-public/demo/
 
 # konfiguracje zapisywane przez użytkowników (api/configurations.php)
 public/data/configurations/*.json
