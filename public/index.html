@@ -75,7 +75,7 @@
 
     /* ---------- prawy górny róg + tryby (prawa krawędź) ---------- */
     .planner-right {
-      position: absolute; top: 12px; right: 12px; bottom: 52px; z-index: 2;
+      position: absolute; top: 12px; right: 12px; bottom: 175px; z-index: 2;
       display: flex; flex-direction: column; align-items: flex-end; gap: 10px; pointer-events: none;
     }
     .planner-right > * { pointer-events: auto; }
@@ -168,6 +168,39 @@
       font: 600 11px/1.3 system-ui, sans-serif; white-space: nowrap; box-shadow: 0 0 0 1px rgba(217,48,37,.3);
     }
     .planner-dim-live, .planner-dim-hot { background: #ff8a3d; color: #fff; box-shadow: none; }
+
+    /* ---------- ViewCube (prawy dolny róg; tworzony przez Viewer – viewcube.js) ---------- */
+    .planner-viewcube {
+      position: absolute; right: 30px; bottom: 82px; z-index: 2; width: var(--cube); height: var(--cube);
+      perspective: 480px; filter: drop-shadow(0 2px 4px rgba(0,0,0,.25));
+    }
+    .planner-viewcube-cube { position: absolute; inset: 0; transform-style: preserve-3d; }
+    .planner-viewcube-face {
+      position: absolute; inset: 0; box-sizing: border-box; display: grid; place-items: center; margin: 0; padding: 0;
+      border: 1px solid #aeb6bf; background: rgba(250,251,252,.96); color: #3a4450; cursor: pointer; user-select: none;
+      font: 700 10.5px/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .03em; backface-visibility: hidden;
+    }
+    .planner-viewcube-top { background: rgba(232,241,251,.97); }
+    .planner-viewcube-corner {
+      position: absolute; left: 0; top: 0; margin: 0; padding: 0; border: 0; transform-origin: 0 0;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%); background: #d5dbe2; cursor: pointer; backface-visibility: hidden;
+    }
+    .planner-viewcube-corner:hover { background: #ff8a3d; }
+    .planner-viewcube-corner.is-disabled { background: #c9ced5; cursor: default; pointer-events: none; }
+    .planner-viewcube-face:hover { background: #ff8a3d; border-color: #ff8a3d; color: #fff; }
+    .planner-viewcube-face:focus-visible { outline: 2px solid #d0621a; outline-offset: -3px; }
+    .planner-viewcube-arrows {
+      position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); display: flex; gap: 22px;
+    }
+    .planner-viewcube-arrows button {
+      display: grid; place-items: center; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 7px;
+      background: rgba(255,255,255,.92); color: #3a4450; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.25);
+    }
+    .planner-viewcube-arrows button:hover { background: #ff8a3d; color: #fff; }
+    .planner-viewcube-arrows svg { width: 16px; height: 16px; }
+    .planner-viewcube-bottom, .planner-viewcube-bottom:hover {
+      background: rgba(222,226,231,.95); border-color: #c5cbd2; color: #a1a9b2; cursor: default; pointer-events: none;
+    }
 
     /* ---------- spacer: celownik ---------- */
     .planner-crosshair {

@@ -40,6 +40,7 @@ resources/js/viewer/      kod 3D niezależny od strony
   rooms.js                wykrywanie pomieszczeń (obszary zamknięte ścianami)
   editor.js               operacje na danych: punkty, ściany, podział ściany, dociąganie
   ground.js               grunt z kropkami siatki i delikatnym odbiciem lustrzanym (shader + Reflector)
+  viewcube.js             ViewCube (CSS 3D): kierunek kamery i szybkie widoki z boków / z góry
   effects.js              post-processing: ambient occlusion (GTAO), tone mapping, MSAA
   textures.js             proceduralna tekstura AO ścian
   walls.js / floors.js    budowanie meshy ścian (z wyciętymi otworami) i podłóg
@@ -160,6 +161,14 @@ Nieznany slug – 404 serwera. `?uuid=…` działa także na stronach demo (link
   poza widok): nazwa, wymiary, obrót / parapet / wysokość od podłogi, komentarz i link zewnętrzny (tylko `http(s)`,
   bez schematu – dopisywane `https://`). Komentarz i link zapisywane są w JSON (`comment`, `link`) i pokazywane
   w opisie pod kursorem (komentarz skrócony).
+- **ViewCube** (prawy dolny róg) – sześcian obraca się razem z kamerą (Przód = strona +z, Prawo = +x).
+  Klik w ściankę: kamera płynnie, po łuku wokół celu, ustawia się w tej płaszczyźnie (przód / tył / lewo / prawo –
+  lekko z góry, góra – rzut z góry; dół – nieaktywny). Pochylenie sześcianu jest ograniczone do ok. 20–65°, żeby
+  górna i boczna ścianka zawsze były klikalne; strzałki pod nim obracają widok o 90° do sąsiedniej strony.
+  Narożniki są ścięte – klik w górny narożnik ustawia widok pod kątem, wzdłuż przekątnej sześcianu (z ukosa,
+  ok. 35° z góry); dolne narożniki, jak dół, są nieaktywne.
+  `viewer.viewFrom('top')`, `viewer.viewFrom('top-front-right')`, `viewer.rotateView(1)`, opcja `viewCube: false`
+  wyłącza. W trybie spaceru ukryty.
 - **Dwuklik** w obiekt, otwór, akcesorium albo ścianę – kamera płynnie podjeżdża i patrzy na niego
   (akcesoria i otwory – od frontu) – `viewer.focusOn(kind, uuid)`.
 

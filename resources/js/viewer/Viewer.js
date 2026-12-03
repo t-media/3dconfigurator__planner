@@ -14,6 +14,7 @@ import { disposeObject } from './components/models';
 import { createFloorTextures } from './components/floors/textures';
 import { buildObject, placeObject, createObject, objectSize } from './furniture';
 import { createGround } from './ground';
+import { createViewCube, VIEW_SIDES, VIEW_CORNERS } from './viewcube';
 import { createEffects } from './effects';
 import { pointInPolygon, signedArea } from './rooms';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
@@ -37,6 +38,8 @@ const ROTATE_PER_PX = 0.75;  // [°/px] obrót obiektu przy przeciąganiu przyci
 const ROTATE_SNAP = 15;      // [°] krok obrotu przy włączonym dociąganiu
 const ROTATE_CLICK = 45;     // [°] obrót po kliknięciu przycisku obrotu
 const FOCUS_DURATION = 700;  // [ms] dojazd kamery do obiektu po dwukliku
+const VIEW_DURATION = 650;   // [ms] obrót kamery po kliknięciu ścianki ViewCube
+const VIEW_ELEVATION = 0.08; // [rad] widoki z boku lekko z góry (orbita nie schodzi do samego poziomu)
 const OBJECT_HOVER = 0x3a1c00;
 const FLOOR_SELECTED = 0x0e2c52;
 export const DEFAULT_FLOOR = 'oak-natural';   // podłoga pomieszczeń bez wybranego materiału (efekt floorPanels)
@@ -116,6 +119,7 @@ export class Viewer {
       gridStep: 0.25,                  // [m] rozstaw siatki (kropek) i krok dociągania
       wallEdges: true,                 // ciemne linie na krawędziach ścian
       wallEditing: true,               // przesuwanie ścian i ich punktów (wyłączone: ścianę można tylko zaznaczyć)
+      viewCube: true,                  // ViewCube w prawym dolnym rogu (kierunek kamery, szybkie widoki)
       ...options,
       effects: { ...EFFECTS, ...options.effects },  // efekty specjalne (patrz EFFECTS)
     };
@@ -188,6 +192,9 @@ export class Viewer {
     this.resizeObserver = new ResizeObserver(() => this.#resize());
     this.resizeObserver.observe(container);
     this.#resize();
+
+    // ViewCube: obraca się razem z kamerą, klik w ściankę – widok z tej strony
+    if (this.opts.viewCube) this.viewCube = createViewCube(container, (side) => this.viewFrom(side));
 
     this.renderer.setAnimationLoop(() => this.#tick());
   }
@@ -652,6 +659,7 @@ export class Viewer {
       window.addEventListener('blur', this.onWalkBlur);
       document.addEventListener('pointerlockchange', this.onLockChange);
       dom.style.cursor = 'grab';
+      this.viewCube?.setVisible(false);
     } else {
       const { saved } = this.walk;
       window.removeEventListener('keydown', this.onWalkKey);
@@ -665,6 +673,7 @@ export class Viewer {
       this.controls.enabled = true;
       this.controls.update();
       dom.style.cursor = '';
+      this.viewCube?.setVisible(true);
     }
     this.#emitWalk();
   }
@@ -736,6 +745,39 @@ export class Viewer {
     }
   }
 
+  /**
+   * Widok z jednej strony (ViewCube): 'front' (+z), 'back', 'left', 'right' (+x), 'top', albo z narożnika
+   * pod kątem: 'top-front-right', 'top-front-left', 'top-back-right', 'top-back-left' (przekątna sześcianu). Kamera płynnie obraca się
+   * po łuku wokół celu, odległość zostaje. Widoki z boku – lekko z góry (VIEW_ELEVATION).
+   */
+  viewFrom(side) {
+    if (side === 'rotate-left' || side === 'rotate-right') return this.rotateView(side === 'rotate-right' ? 1 : -1);
+    const def = VIEW_SIDES[side] ?? VIEW_CORNERS[side];
+    if (!def || def.disabled || this.walk) return false;
+    const goal = this.#goal();
+    const dist = goal.position.distanceTo(goal.target);
+    const dir = new THREE.Vector3(...def.dir);
+    if (side === 'top') dir.set(0, 1, 0.0015);         // nie dokładnie w pionie – kamera wie, gdzie jest "góra" ekranu
+    else if (VIEW_CORNERS[side]) dir.normalize();       // narożnik: wzdłuż przekątnej sześcianu (ok. 35° z góry)
+    else dir.multiplyScalar(Math.cos(VIEW_ELEVATION)).setY(Math.sin(VIEW_ELEVATION));
+    dir.normalize();
+    this.#animateTo({ target: goal.target, position: goal.target.clone().addScaledVector(dir, dist) }, VIEW_DURATION, true);
+    return true;
+  }
+
+  /**
+   * Obrót widoku o 90° wokół pionu do sąsiedniej strony (ViewCube – strzałki): step = 1 – w prawo
+   * (kamera obiega scenę w prawo: przód -> prawo -> tył -> lewo), −1 – w lewo. Z widoku z góry – na najbliższy bok.
+   */
+  rotateView(step = 1) {
+    if (this.walk) return false;
+    const order = ['front', 'right', 'back', 'left'];
+    const goal = this.#goal();
+    const off = goal.position.clone().sub(goal.target);
+    const i = Math.round(Math.atan2(off.x, off.z) / (Math.PI / 2));       // przód = 0, prawo = 1, tył = ±2, lewo = −1
+    return this.viewFrom(order[(((i + step) % 4) + 4) % 4]);
+  }
+
   /** Stan kamery widoku (do zapisu konfiguracji): { position: [x, y, z], target: [x, y, z] }. */
   getCamera() {
     const r = (v) => v.toArray().map((n) => +n.toFixed(3));
@@ -778,6 +820,7 @@ export class Viewer {
     this.handleGeometry.dispose();
     this.gizmoBox.geometry.dispose();
     this.gizmoBar.element.remove();
+    this.viewCube?.dispose();
     this.labelRenderer.domElement.remove();
     this.controls.dispose();
     this.renderer.dispose();
@@ -811,13 +854,27 @@ export class Viewer {
     };
   }
 
-  #animateTo(to, duration = this.opts.animDuration) {
+  /**
+   * Animacja kamery do stanu `to`. orbit = true – kamera jedzie po łuku wokół celu (kierunek obracany, odległość
+   * interpolowana), a nie po prostej – np. z przodu na tył nie przelatuje przez środek sceny.
+   */
+  #animateTo(to, duration = this.opts.animDuration, orbit = false) {
     const goal = this.#goal();
-    this.camAnim = {
+    const a = {
       start: performance.now(), duration,
       from: { target: this.controls.target.clone(), position: this.camera.position.clone() },
       to: { target: to.target ?? goal.target, position: to.position ?? goal.position },
     };
+    if (orbit) {
+      const f = a.from.position.clone().sub(a.from.target), t = a.to.position.clone().sub(a.to.target);
+      const fd = f.clone().normalize(), td = t.clone().normalize();
+      // kierunki przeciwne (przód <-> tył): obrót wokół pionu, nie "pod podłogą"
+      const q = fd.dot(td) < -0.999
+        ? new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), Math.PI)
+        : new THREE.Quaternion().setFromUnitVectors(fd, td);
+      a.orbit = { dir: fd, q, fromLen: f.length(), toLen: t.length() };
+    }
+    this.camAnim = a;
   }
 
   #updateCamAnim() {
@@ -826,7 +883,14 @@ export class Viewer {
     const t = Math.min((performance.now() - a.start) / a.duration, 1);
     const k = 1 - Math.pow(1 - t, 3);                   // easeOutCubic
     this.controls.target.lerpVectors(a.from.target, a.to.target, k);
-    this.camera.position.lerpVectors(a.from.position, a.to.position, k);
+    if (a.orbit) {
+      const o = a.orbit;
+      const off = o.dir.clone().applyQuaternion(new THREE.Quaternion().slerp(o.q, k))
+        .multiplyScalar(THREE.MathUtils.lerp(o.fromLen, o.toLen, k));
+      this.camera.position.copy(this.controls.target).add(off);
+    } else {
+      this.camera.position.lerpVectors(a.from.position, a.to.position, k);
+    }
     if (t >= 1) this.camAnim = null;
   }
 
@@ -2207,5 +2271,6 @@ export class Viewer {
     if (this.opts.effects.ao) this.post.render();   // AO wymaga post-processingu
     else this.renderer.render(this.scene, this.camera);
     this.labelRenderer.render(this.scene, this.camera);
+    this.viewCube?.update(this.camera);
   }
 }

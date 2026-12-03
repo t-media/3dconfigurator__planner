@@ -104058,16 +104058,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_floors_textures__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./components/floors/textures */ "./resources/js/viewer/components/floors/textures.js");
 /* harmony import */ var _furniture__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./furniture */ "./resources/js/viewer/furniture.js");
 /* harmony import */ var _ground__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./ground */ "./resources/js/viewer/ground.js");
-/* harmony import */ var _effects__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./effects */ "./resources/js/viewer/effects.js");
-/* harmony import */ var _rooms__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./rooms */ "./resources/js/viewer/rooms.js");
-/* harmony import */ var three_examples_jsm_environments_RoomEnvironment_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! three/examples/jsm/environments/RoomEnvironment.js */ "./node_modules/three/examples/jsm/environments/RoomEnvironment.js");
-/* harmony import */ var _editor__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./editor */ "./resources/js/viewer/editor.js");
+/* harmony import */ var _viewcube__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./viewcube */ "./resources/js/viewer/viewcube.js");
+/* harmony import */ var _effects__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./effects */ "./resources/js/viewer/effects.js");
+/* harmony import */ var _rooms__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./rooms */ "./resources/js/viewer/rooms.js");
+/* harmony import */ var three_examples_jsm_environments_RoomEnvironment_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! three/examples/jsm/environments/RoomEnvironment.js */ "./node_modules/three/examples/jsm/environments/RoomEnvironment.js");
+/* harmony import */ var _editor__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./editor */ "./resources/js/viewer/editor.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _createForOfIteratorHelper(r, e) { var t = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (!t) { if (Array.isArray(r) || (t = _unsupportedIterableToArray(r)) || e && r && "number" == typeof r.length) { t && (r = t); var _n = 0, F = function F() {}; return { s: F, n: function n() { return _n >= r.length ? { done: !0 } : { done: !1, value: r[_n++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var o, a = !0, u = !1; return { s: function s() { t = t.call(r); }, n: function n() { var r = t.next(); return a = r.done, r; }, e: function e(r) { u = !0, o = r; }, f: function f() { try { a || null == t["return"] || t["return"](); } finally { if (u) throw o; } } }; }
+function _construct(t, e, r) { if (_isNativeReflectConstruct()) return Reflect.construct.apply(null, arguments); var o = [null]; o.push.apply(o, e); var p = new (t.bind.apply(t, o))(); return r && _setPrototypeOf(p, r.prototype), p; }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
+function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
 function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
-function _createForOfIteratorHelper(r, e) { var t = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (!t) { if (Array.isArray(r) || (t = _unsupportedIterableToArray(r)) || e && r && "number" == typeof r.length) { t && (r = t); var _n = 0, F = function F() {}; return { s: F, n: function n() { return _n >= r.length ? { done: !0 } : { done: !1, value: r[_n++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var o, a = !0, u = !1; return { s: function s() { t = t.call(r); }, n: function n() { var r = t.next(); return a = r.done, r; }, e: function e(r) { u = !0, o = r; }, f: function f() { try { a || null == t["return"] || t["return"](); } finally { if (u) throw o; } } }; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -104103,6 +104107,7 @@ function _assertClassBrand(e, t, n) { if ("function" == typeof e ? e === t : e.h
 
 
 
+
 var COLOR_WALL = new three__WEBPACK_IMPORTED_MODULE_1__.Color(0xf5f5f0);
 var COLOR_WALL_REAL = new three__WEBPACK_IMPORTED_MODULE_1__.Color(0xe4e0d8);
 var BG_SIMPLE = new three__WEBPACK_IMPORTED_MODULE_1__.Color(0xe9edf2);
@@ -104119,6 +104124,8 @@ var ROTATE_PER_PX = 0.75; // [°/px] obrót obiektu przy przeciąganiu przycisku
 var ROTATE_SNAP = 15; // [°] krok obrotu przy włączonym dociąganiu
 var ROTATE_CLICK = 45; // [°] obrót po kliknięciu przycisku obrotu
 var FOCUS_DURATION = 700; // [ms] dojazd kamery do obiektu po dwukliku
+var VIEW_DURATION = 650; // [ms] obrót kamery po kliknięciu ścianki ViewCube
+var VIEW_ELEVATION = 0.08; // [rad] widoki z boku lekko z góry (orbita nie schodzi do samego poziomu)
 var OBJECT_HOVER = 0x3a1c00;
 var FLOOR_SELECTED = 0x0e2c52;
 var DEFAULT_FLOOR = 'oak-natural'; // podłoga pomieszczeń bez wybranego materiału (efekt floorPanels)
@@ -104231,7 +104238,9 @@ var Viewer = /*#__PURE__*/function () {
       // [m] rozstaw siatki (kropek) i krok dociągania
       wallEdges: true,
       // ciemne linie na krawędziach ścian
-      wallEditing: true
+      wallEditing: true,
+      // przesuwanie ścian i ich punktów (wyłączone: ścianę można tylko zaznaczyć)
+      viewCube: true
     }, options), {}, {
       effects: _objectSpread(_objectSpread({}, EFFECTS), options.effects) // efekty specjalne (patrz EFFECTS)
     });
@@ -104306,7 +104315,7 @@ var Viewer = /*#__PURE__*/function () {
     };
     _assertClassBrand(_Viewer_brand, this, _setupPointer).call(this);
     // post-processing dla efektu AO (bez obiektów pomocniczych)
-    this.post = (0,_effects__WEBPACK_IMPORTED_MODULE_15__.createEffects)(this.renderer, this.scene, this.camera, [this.handleGroup, this.gizmo, this.previewGroup]);
+    this.post = (0,_effects__WEBPACK_IMPORTED_MODULE_16__.createEffects)(this.renderer, this.scene, this.camera, [this.handleGroup, this.gizmo, this.previewGroup]);
     _assertClassBrand(_Viewer_brand, this, _applyEffects).call(this);
 
     // Rozmiar wg kontenera, nie okna -> działa w dowolnym layoucie
@@ -104315,6 +104324,11 @@ var Viewer = /*#__PURE__*/function () {
     });
     this.resizeObserver.observe(container);
     _assertClassBrand(_Viewer_brand, this, _resize).call(this);
+
+    // ViewCube: obraca się razem z kamerą, klik w ściankę – widok z tej strony
+    if (this.opts.viewCube) this.viewCube = (0,_viewcube__WEBPACK_IMPORTED_MODULE_15__.createViewCube)(container, function (side) {
+      return _this.viewFrom(side);
+    });
     this.renderer.setAnimationLoop(function () {
       return _assertClassBrand(_Viewer_brand, _this, _tick).call(_this);
     });
@@ -104521,7 +104535,7 @@ var Viewer = /*#__PURE__*/function () {
     value: function removeWall(uuid) {
       if (!_assertClassBrand(_Viewer_brand, this, _wallData).call(this, uuid)) return;
       if (this.selectedUuid === uuid) this.select(null);
-      (0,_editor__WEBPACK_IMPORTED_MODULE_18__.removeWall)(this.data, uuid);
+      (0,_editor__WEBPACK_IMPORTED_MODULE_19__.removeWall)(this.data, uuid);
       _assertClassBrand(_Viewer_brand, this, _setHovered).call(this, null, null);
       _assertClassBrand(_Viewer_brand, this, _rebuild).call(this);
       _assertClassBrand(_Viewer_brand, this, _emitChange).call(this);
@@ -104641,7 +104655,7 @@ var Viewer = /*#__PURE__*/function () {
       this.setFloorEdit(false);
       var t = this.controls.target,
         step = _assertClassBrand(_Viewer_brand, this, _step).call(this);
-      var obj = Object.assign((0,_furniture__WEBPACK_IMPORTED_MODULE_13__.createObject)(this.data, type, (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(t.x, step), (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(t.z, step)), props);
+      var obj = Object.assign((0,_furniture__WEBPACK_IMPORTED_MODULE_13__.createObject)(this.data, type, (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(t.x, step), (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(t.z, step)), props);
       _assertClassBrand(_Viewer_brand, this, _buildObjects).call(this);
       this.selectObject(obj.uuid);
       _assertClassBrand(_Viewer_brand, this, _emitChange).call(this);
@@ -104904,6 +104918,7 @@ var Viewer = /*#__PURE__*/function () {
       if (enabled === !!this.walk) return;
       var dom = this.renderer.domElement;
       if (enabled) {
+        var _this$viewCube;
         if (!this.data) return;
         if (this.tool !== TOOL_SELECT) this.setTool(TOOL_SELECT);
         this.setFloorEdit(false);
@@ -104949,7 +104964,9 @@ var Viewer = /*#__PURE__*/function () {
         window.addEventListener('blur', this.onWalkBlur);
         document.addEventListener('pointerlockchange', this.onLockChange);
         dom.style.cursor = 'grab';
+        (_this$viewCube = this.viewCube) === null || _this$viewCube === void 0 || _this$viewCube.setVisible(false);
       } else {
+        var _this$viewCube2;
         var saved = this.walk.saved;
         window.removeEventListener('keydown', this.onWalkKey);
         window.removeEventListener('keyup', this.onWalkKey);
@@ -104962,6 +104979,7 @@ var Viewer = /*#__PURE__*/function () {
         this.controls.enabled = true;
         this.controls.update();
         dom.style.cursor = '';
+        (_this$viewCube2 = this.viewCube) === null || _this$viewCube2 === void 0 || _this$viewCube2.setVisible(true);
       }
       _assertClassBrand(_Viewer_brand, this, _emitWalk).call(this);
     }
@@ -105065,6 +105083,48 @@ var Viewer = /*#__PURE__*/function () {
       }
     }
 
+    /**
+     * Widok z jednej strony (ViewCube): 'front' (+z), 'back', 'left', 'right' (+x), 'top', albo z narożnika
+     * pod kątem: 'top-front-right', 'top-front-left', 'top-back-right', 'top-back-left' (przekątna sześcianu). Kamera płynnie obraca się
+     * po łuku wokół celu, odległość zostaje. Widoki z boku – lekko z góry (VIEW_ELEVATION).
+     */
+  }, {
+    key: "viewFrom",
+    value: function viewFrom(side) {
+      var _VIEW_SIDES$side;
+      if (side === 'rotate-left' || side === 'rotate-right') return this.rotateView(side === 'rotate-right' ? 1 : -1);
+      var def = (_VIEW_SIDES$side = _viewcube__WEBPACK_IMPORTED_MODULE_15__.VIEW_SIDES[side]) !== null && _VIEW_SIDES$side !== void 0 ? _VIEW_SIDES$side : _viewcube__WEBPACK_IMPORTED_MODULE_15__.VIEW_CORNERS[side];
+      if (!def || def.disabled || this.walk) return false;
+      var goal = _assertClassBrand(_Viewer_brand, this, _goal).call(this);
+      var dist = goal.position.distanceTo(goal.target);
+      var dir = _construct(three__WEBPACK_IMPORTED_MODULE_1__.Vector3, _toConsumableArray(def.dir));
+      if (side === 'top') dir.set(0, 1, 0.0015); // nie dokładnie w pionie – kamera wie, gdzie jest "góra" ekranu
+      else if (_viewcube__WEBPACK_IMPORTED_MODULE_15__.VIEW_CORNERS[side]) dir.normalize(); // narożnik: wzdłuż przekątnej sześcianu (ok. 35° z góry)
+      else dir.multiplyScalar(Math.cos(VIEW_ELEVATION)).setY(Math.sin(VIEW_ELEVATION));
+      dir.normalize();
+      _assertClassBrand(_Viewer_brand, this, _animateTo).call(this, {
+        target: goal.target,
+        position: goal.target.clone().addScaledVector(dir, dist)
+      }, VIEW_DURATION, true);
+      return true;
+    }
+
+    /**
+     * Obrót widoku o 90° wokół pionu do sąsiedniej strony (ViewCube – strzałki): step = 1 – w prawo
+     * (kamera obiega scenę w prawo: przód -> prawo -> tył -> lewo), −1 – w lewo. Z widoku z góry – na najbliższy bok.
+     */
+  }, {
+    key: "rotateView",
+    value: function rotateView() {
+      var step = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 1;
+      if (this.walk) return false;
+      var order = ['front', 'right', 'back', 'left'];
+      var goal = _assertClassBrand(_Viewer_brand, this, _goal).call(this);
+      var off = goal.position.clone().sub(goal.target);
+      var i = Math.round(Math.atan2(off.x, off.z) / (Math.PI / 2)); // przód = 0, prawo = 1, tył = ±2, lewo = −1
+      return this.viewFrom(order[((i + step) % 4 + 4) % 4]);
+    }
+
     /** Stan kamery widoku (do zapisu konfiguracji): { position: [x, y, z], target: [x, y, z] }. */
   }, {
     key: "getCamera",
@@ -105114,7 +105174,7 @@ var Viewer = /*#__PURE__*/function () {
   }, {
     key: "dispose",
     value: function dispose() {
-      var _this$envMap;
+      var _this$envMap, _this$viewCube3;
       this.setWalkMode(false);
       this.renderer.setAnimationLoop(null);
       this.resizeObserver.disconnect();
@@ -105143,6 +105203,7 @@ var Viewer = /*#__PURE__*/function () {
       this.handleGeometry.dispose();
       this.gizmoBox.geometry.dispose();
       this.gizmoBar.element.remove();
+      (_this$viewCube3 = this.viewCube) === null || _this$viewCube3 === void 0 || _this$viewCube3.dispose();
       this.labelRenderer.domElement.remove();
       this.controls.dispose();
       this.renderer.dispose();
@@ -105180,11 +105241,16 @@ function _goal() {
     position: ((_a$to$position = a === null || a === void 0 ? void 0 : a.to.position) !== null && _a$to$position !== void 0 ? _a$to$position : this.camera.position).clone()
   };
 }
+/**
+ * Animacja kamery do stanu `to`. orbit = true – kamera jedzie po łuku wokół celu (kierunek obracany, odległość
+ * interpolowana), a nie po prostej – np. z przodu na tył nie przelatuje przez środek sceny.
+ */
 function _animateTo(to) {
   var _to$target, _to$position;
   var duration = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : this.opts.animDuration;
+  var orbit = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
   var goal = _assertClassBrand(_Viewer_brand, this, _goal).call(this);
-  this.camAnim = {
+  var a = {
     start: performance.now(),
     duration: duration,
     from: {
@@ -105196,6 +105262,21 @@ function _animateTo(to) {
       position: (_to$position = to.position) !== null && _to$position !== void 0 ? _to$position : goal.position
     }
   };
+  if (orbit) {
+    var f = a.from.position.clone().sub(a.from.target),
+      t = a.to.position.clone().sub(a.to.target);
+    var fd = f.clone().normalize(),
+      td = t.clone().normalize();
+    // kierunki przeciwne (przód <-> tył): obrót wokół pionu, nie "pod podłogą"
+    var q = fd.dot(td) < -0.999 ? new three__WEBPACK_IMPORTED_MODULE_1__.Quaternion().setFromAxisAngle(new three__WEBPACK_IMPORTED_MODULE_1__.Vector3(0, 1, 0), Math.PI) : new three__WEBPACK_IMPORTED_MODULE_1__.Quaternion().setFromUnitVectors(fd, td);
+    a.orbit = {
+      dir: fd,
+      q: q,
+      fromLen: f.length(),
+      toLen: t.length()
+    };
+  }
+  this.camAnim = a;
 }
 function _updateCamAnim() {
   var a = this.camAnim;
@@ -105203,7 +105284,13 @@ function _updateCamAnim() {
   var t = Math.min((performance.now() - a.start) / a.duration, 1);
   var k = 1 - Math.pow(1 - t, 3); // easeOutCubic
   this.controls.target.lerpVectors(a.from.target, a.to.target, k);
-  this.camera.position.lerpVectors(a.from.position, a.to.position, k);
+  if (a.orbit) {
+    var o = a.orbit;
+    var off = o.dir.clone().applyQuaternion(new three__WEBPACK_IMPORTED_MODULE_1__.Quaternion().slerp(o.q, k)).multiplyScalar(three__WEBPACK_IMPORTED_MODULE_1__.MathUtils.lerp(o.fromLen, o.toLen, k));
+    this.camera.position.copy(this.controls.target).add(off);
+  } else {
+    this.camera.position.lerpVectors(a.from.position, a.to.position, k);
+  }
   if (t >= 1) this.camAnim = null;
 }
 function _zoomStep(scale) {
@@ -105282,7 +105369,7 @@ function _applyEffects() {
   if (fx.environment && !this.envMap) {
     // oświetlenie i odbicia z otoczenia (wnętrze studia) – miękkie światło rozproszone, refleksy na chromie i szkle
     var pmrem = new three__WEBPACK_IMPORTED_MODULE_0__.PMREMGenerator(r);
-    this.envMap = pmrem.fromScene(new three_examples_jsm_environments_RoomEnvironment_js__WEBPACK_IMPORTED_MODULE_17__.RoomEnvironment(), 0.04).texture;
+    this.envMap = pmrem.fromScene(new three_examples_jsm_environments_RoomEnvironment_js__WEBPACK_IMPORTED_MODULE_18__.RoomEnvironment(), 0.04).texture;
     pmrem.dispose();
   }
   this.scene.environment = fx.environment ? this.envMap : null;
@@ -105337,7 +105424,7 @@ function _buildRoomLights(rooms, height) {
       var _step3$value = _step3.value,
         polygon = _step3$value.polygon,
         holes = _step3$value.holes;
-      var area = Math.abs((0,_rooms__WEBPACK_IMPORTED_MODULE_16__.signedArea)(polygon));
+      var area = Math.abs((0,_rooms__WEBPACK_IMPORTED_MODULE_17__.signedArea)(polygon));
       // środek ciężkości wielokąta; gdy wypada poza pomieszczeniem (np. kształt L) – środek ramki
       var cx = 0,
         cz = 0,
@@ -105355,8 +105442,8 @@ function _buildRoomLights(rooms, height) {
         z: cz / (3 * a2)
       } : polygon[0];
       var inside = function inside(p) {
-        return (0,_rooms__WEBPACK_IMPORTED_MODULE_16__.pointInPolygon)(p, polygon) && !holes.some(function (h) {
-          return (0,_rooms__WEBPACK_IMPORTED_MODULE_16__.pointInPolygon)(p, h);
+        return (0,_rooms__WEBPACK_IMPORTED_MODULE_17__.pointInPolygon)(p, polygon) && !holes.some(function (h) {
+          return (0,_rooms__WEBPACK_IMPORTED_MODULE_17__.pointInPolygon)(p, h);
         });
       };
       if (!inside(c)) c = (_polygon$map$find = polygon.map(function (p) {
@@ -105418,7 +105505,7 @@ function _updatePreview() {
   this.previewWall.visible = false;
   if (!active) return;
   this.previewCursor.position.set(d.cursor.x, (_d$cursor$y = d.cursor.y) !== null && _d$cursor$y !== void 0 ? _d$cursor$y : 0, d.cursor.z);
-  var last = d.chain.length ? (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(this.data, d.chain.at(-1)) : null;
+  var last = d.chain.length ? (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(this.data, d.chain.at(-1)) : null;
   if (!last) return;
   var dx = d.cursor.x - last.x,
     dz = d.cursor.z - last.z;
@@ -105450,14 +105537,14 @@ function _updateHandles() {
     _this7.handleGroup.remove(m);
   });
   if (!this.data) return;
-  var heights = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.pointHeights)(this.data);
+  var heights = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.pointHeights)(this.data);
   var _iterator3 = _createForOfIteratorHelper(_assertClassBrand(_Viewer_brand, this, _handleIds).call(this)),
     _step4;
   try {
     for (_iterator3.s(); !(_step4 = _iterator3.n()).done;) {
       var _this$press4, _heights$get;
       var id = _step4.value;
-      var p = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(this.data, id);
+      var p = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(this.data, id);
       if (!p) continue;
       var hot = id === this.hoverPointId || id === ((_this$press4 = this.press) === null || _this$press4 === void 0 ? void 0 : _this$press4.pointId);
       var mesh = new three__WEBPACK_IMPORTED_MODULE_1__.Mesh(this.handleGeometry, new three__WEBPACK_IMPORTED_MODULE_1__.MeshBasicMaterial({
@@ -105782,7 +105869,7 @@ function _pointAt(ids) {
     x: (this.pointer.x + 1) / 2 * w,
     y: (1 - this.pointer.y) / 2 * h
   };
-  var heights = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.pointHeights)(this.data);
+  var heights = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.pointHeights)(this.data);
   var best = null,
     bestD = PICK_RADIUS;
   var _iterator7 = _createForOfIteratorHelper(ids),
@@ -105791,7 +105878,7 @@ function _pointAt(ids) {
     for (_iterator7.s(); !(_step8 = _iterator7.n()).done;) {
       var _heights$get2;
       var id = _step8.value;
-      var p = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(this.data, id);
+      var p = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(this.data, id);
       if (!p) continue;
       var a = toPx(new three__WEBPACK_IMPORTED_MODULE_1__.Vector3(p.x, 0, p.z));
       var b = toPx(new three__WEBPACK_IMPORTED_MODULE_1__.Vector3(p.x, (_heights$get2 = heights.get(id)) !== null && _heights$get2 !== void 0 ? _heights$get2 : 0, p.z));
@@ -105903,9 +105990,9 @@ function _onPress(e) {
     axis = null;
   if (pointId) {
     var _pointHeights$get;
-    var p = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(this.data, pointId);
+    var p = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(this.data, pointId);
     moving = [p];
-    grabY = (_pointHeights$get = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.pointHeights)(this.data).get(pointId)) !== null && _pointHeights$get !== void 0 ? _pointHeights$get : 0;
+    grabY = (_pointHeights$get = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.pointHeights)(this.data).get(pointId)) !== null && _pointHeights$get !== void 0 ? _pointHeights$get : 0;
     Object.assign(this.press, {
       kind: 'point',
       pointId: pointId
@@ -105967,7 +106054,7 @@ function _onPress(e) {
   } else {
     var _wall = _assertClassBrand(_Viewer_brand, this, _wallData).call(this, hit.uuid);
     moving = _toConsumableArray(new Set(_wall.points.map(String))).map(function (id) {
-      return (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(_this13.data, id);
+      return (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(_this13.data, id);
     }).filter(Boolean);
     grabY = hit.point.y;
     // ściana z 2 punktów przesuwa się tylko prostopadle do siebie, łamana – swobodnie
@@ -106108,7 +106195,7 @@ function _onDragMove(e) {
   }
   var step = _assertClassBrand(_Viewer_brand, this, _step).call(this);
   var toGrid = function toGrid(v) {
-    return (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(v, step);
+    return (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(v, step);
   };
   if (pr.kind === 'rotate') {
     // przeciąganie w prawo = obrót zgodnie z ruchem wskazówek zegara (patrząc z góry)
@@ -106255,8 +106342,8 @@ function _dragWallItem(pr) {
     if (Math.abs(nr.y) < 0.5 && along < 0.7) side = nr.x * proj.n.x + nr.z * proj.n.z > 0 ? 'left' : 'right';
   }
   var step = _assertClassBrand(_Viewer_brand, this, _step).call(this);
-  var offset = +((0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(proj.along - pr.grab.t - proj.seg.start, step) + proj.seg.start).toFixed(4);
-  var elevation = Math.max(0, (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(hit.point.y - pr.grab.y, step));
+  var offset = +((0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(proj.along - pr.grab.t - proj.seg.start, step) + proj.seg.start).toFixed(4);
+  var elevation = Math.max(0, (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(hit.point.y - pr.grab.y, step));
   if (wallId === item.wall && side === item.side && offset === item.offset && elevation === item.elevation) return;
   Object.assign(item, {
     wall: wallId,
@@ -106334,18 +106421,18 @@ function _updateDrawCursor() {
   }
   if (id) {
     var _pointHeights$get2;
-    var p = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(this.data, id);
+    var p = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(this.data, id);
     cursor = {
       x: p.x,
       z: p.z,
-      y: (_pointHeights$get2 = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.pointHeights)(this.data).get(id)) !== null && _pointHeights$get2 !== void 0 ? _pointHeights$get2 : 0
+      y: (_pointHeights$get2 = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.pointHeights)(this.data).get(id)) !== null && _pointHeights$get2 !== void 0 ? _pointHeights$get2 : 0
     };
   } else if (!cursor) {
     this.raycaster.setFromCamera(this.pointer, this.camera);
     var g = this.raycaster.ray.intersectPlane(this.groundPlane, new three__WEBPACK_IMPORTED_MODULE_1__.Vector3());
     cursor = g ? {
-      x: (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(g.x, step),
-      z: (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(g.z, step),
+      x: (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(g.x, step),
+      z: (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(g.z, step),
       y: 0
     } : null;
   }
@@ -106364,7 +106451,7 @@ function _projectOnWall(wallId, hitPoint, step) {
   var wall = _assertClassBrand(_Viewer_brand, this, _wallData).call(this, wallId);
   if (!wall) return null;
   var pts = wall.points.map(function (id) {
-    return (0,_editor__WEBPACK_IMPORTED_MODULE_18__.findPoint)(_this14.data, id);
+    return (0,_editor__WEBPACK_IMPORTED_MODULE_19__.findPoint)(_this14.data, id);
   });
   var best = null;
   for (var i = 0; i < pts.length - 1; i++) {
@@ -106376,8 +106463,8 @@ function _projectOnWall(wallId, hitPoint, step) {
       len2 = dx * dx + dz * dz;
     if (len2 < 1e-9) continue;
     // najpierw dociągnięcie do siatki, potem z powrotem na linię ściany
-    var gx = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(hitPoint.x, step),
-      gz = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.snap)(hitPoint.z, step);
+    var gx = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(hitPoint.x, step),
+      gz = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.snap)(hitPoint.z, step);
     var t = three__WEBPACK_IMPORTED_MODULE_1__.MathUtils.clamp(((gx - a.x) * dx + (gz - a.z) * dz) / len2, 0, 1);
     var x = a.x + dx * t,
       z = a.z + dz * t;
@@ -106420,12 +106507,12 @@ function _drawClick() {
   var target = d.targetId;
   if (!target && d.targetWall) {
     // klik w lico ściany: wstawiamy tam punkt, dalej działa jak klik w istniejący punkt
-    target = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.splitWall)(this.data, d.targetWall.wallId, d.targetWall.segIndex, d.cursor.x, d.cursor.z);
+    target = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.splitWall)(this.data, d.targetWall.wallId, d.targetWall.segIndex, d.cursor.x, d.cursor.z);
   }
 
   // pierwszy klik: początek ciągu (istniejący punkt albo nowy)
   if (!d.chain.length) {
-    var id = target !== null && target !== void 0 ? target : (0,_editor__WEBPACK_IMPORTED_MODULE_18__.addPoint)(this.data, d.cursor.x, d.cursor.z).id;
+    var id = target !== null && target !== void 0 ? target : (0,_editor__WEBPACK_IMPORTED_MODULE_19__.addPoint)(this.data, d.cursor.x, d.cursor.z).id;
     d.chain = [id];
     d.createdStart = !target;
     _assertClassBrand(_Viewer_brand, this, _rebuild).call(this);
@@ -106438,11 +106525,11 @@ function _drawClick() {
   if (target) {
     // dociągnięcie do istniejącego punktu (także początkowego) kończy ciąg;
     // jeśli ściany zamknęły obszar, pomieszczenie z podłogą powstaje samo (rooms.js)
-    (0,_editor__WEBPACK_IMPORTED_MODULE_18__.addWall)(this.data, last, target);
+    (0,_editor__WEBPACK_IMPORTED_MODULE_19__.addWall)(this.data, last, target);
     _assertClassBrand(_Viewer_brand, this, _endChain).call(this);
   } else {
-    var p = (0,_editor__WEBPACK_IMPORTED_MODULE_18__.addPoint)(this.data, d.cursor.x, d.cursor.z);
-    (0,_editor__WEBPACK_IMPORTED_MODULE_18__.addWall)(this.data, last, p.id);
+    var p = (0,_editor__WEBPACK_IMPORTED_MODULE_19__.addPoint)(this.data, d.cursor.x, d.cursor.z);
+    (0,_editor__WEBPACK_IMPORTED_MODULE_19__.addWall)(this.data, last, p.id);
     d.chain.push(p.id);
   }
   _assertClassBrand(_Viewer_brand, this, _rebuild).call(this);
@@ -106452,8 +106539,8 @@ function _drawClick() {
 /** Kończy rysowany ciąg; samotny, nowo dodany punkt startowy (bez ścian) jest usuwany. */
 function _endChain() {
   var d = this.draw;
-  if (d.chain.length === 1 && d.createdStart && !(0,_editor__WEBPACK_IMPORTED_MODULE_18__.isPointUsed)(this.data, d.chain[0])) {
-    (0,_editor__WEBPACK_IMPORTED_MODULE_18__.removePoint)(this.data, d.chain[0]);
+  if (d.chain.length === 1 && d.createdStart && !(0,_editor__WEBPACK_IMPORTED_MODULE_19__.isPointUsed)(this.data, d.chain[0])) {
+    (0,_editor__WEBPACK_IMPORTED_MODULE_19__.removePoint)(this.data, d.chain[0]);
   }
   d.chain = [];
   d.createdStart = false;
@@ -107081,7 +107168,7 @@ function _updateHover() {
   dom.style.cursor = hit ? 'pointer' : '';
 }
 function _tick() {
-  var _this$press9;
+  var _this$press9, _this$viewCube4;
   if (this.walk) _assertClassBrand(_Viewer_brand, this, _updateWalk).call(this);else {
     _assertClassBrand(_Viewer_brand, this, _updateCamAnim).call(this);
     this.controls.update();
@@ -107115,6 +107202,7 @@ function _tick() {
   if (this.opts.effects.ao) this.post.render(); // AO wymaga post-processingu
   else this.renderer.render(this.scene, this.camera);
   this.labelRenderer.render(this.scene, this.camera);
+  (_this$viewCube4 = this.viewCube) === null || _this$viewCube4 === void 0 || _this$viewCube4.update(this.camera);
 }
 
 /***/ },
@@ -114489,6 +114577,274 @@ function uuid() {
     return x.toString(16).padStart(2, '0');
   }).join('');
   return "".concat(h.slice(0, 8), "-").concat(h.slice(8, 12), "-").concat(h.slice(12, 16), "-").concat(h.slice(16, 20), "-").concat(h.slice(20));
+}
+
+/***/ },
+
+/***/ "./resources/js/viewer/viewcube.js"
+/*!*****************************************!*\
+  !*** ./resources/js/viewer/viewcube.js ***!
+  \*****************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   VIEW_CORNERS: () => (/* binding */ VIEW_CORNERS),
+/* harmony export */   VIEW_SIDES: () => (/* binding */ VIEW_SIDES),
+/* harmony export */   createViewCube: () => (/* binding */ createViewCube)
+/* harmony export */ });
+/* harmony import */ var three__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! three */ "./node_modules/three/build/three.core.js");
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+// ViewCube: sześcian z HTML (CSS 3D) obracany razem z kamerą – pokazuje, z której strony patrzymy,
+// a kliknięcie ścianki ustawia kamerę w tej płaszczyźnie (onSelect('front' | 'back' | 'left' | 'right' | 'top')).
+// Strony świata planu: przód = +z, prawo = +x, góra = +y. Dół – tylko do podglądu (nieaktywny).
+// Pochylenie sześcianu jest ograniczone do CUBE_PITCH (obrót wokół pionu – dokładnie jak kamera), żeby górna
+// i boczna ścianka zawsze były klikalne; strzałki pod sześcianem obracają widok o 90° (onSelect('rotate-left' | 'rotate-right')).
+// Narożniki są ścięte: ścianki to ośmiokąty, a w narożnikach siedzą trójkąty prostopadłe do przekątnych sześcianu.
+// Klik w górny narożnik – widok pod kątem (onSelect('top-front-right') itd.); dolne narożniki – nieaktywne.
+
+var VIEW_SIDES = {
+  front: {
+    label: 'Przód',
+    dir: [0, 0, 1]
+  },
+  back: {
+    label: 'Tył',
+    dir: [0, 0, -1]
+  },
+  right: {
+    label: 'Prawo',
+    dir: [1, 0, 0]
+  },
+  left: {
+    label: 'Lewo',
+    dir: [-1, 0, 0]
+  },
+  top: {
+    label: 'Góra',
+    dir: [0, 1, 0]
+  },
+  bottom: {
+    label: 'Dół',
+    dir: [0, -1, 0],
+    disabled: true
+  }
+};
+var NAMES = {
+  x: ['left', 'right'],
+  y: ['bottom', 'top'],
+  z: ['back', 'front']
+};
+var LABELS = {
+  left: 'lewo',
+  right: 'prawo',
+  bottom: 'dół',
+  top: 'góra',
+  back: 'tył',
+  front: 'przód'
+};
+
+/** Narożniki: klucz 'top-front-right' itd., dir – przekątna (x, y, z) ∈ {±1}; dolne nieaktywne. */
+var VIEW_CORNERS = {};
+for (var _i = 0, _arr = [1, -1]; _i < _arr.length; _i++) {
+  var sy = _arr[_i];
+  for (var _i2 = 0, _arr2 = [1, -1]; _i2 < _arr2.length; _i2++) {
+    var sz = _arr2[_i2];
+    for (var _i3 = 0, _arr3 = [1, -1]; _i3 < _arr3.length; _i3++) {
+      var sx = _arr3[_i3];
+      var parts = [NAMES.y[(sy + 1) / 2], NAMES.z[(sz + 1) / 2], NAMES.x[(sx + 1) / 2]];
+      VIEW_CORNERS[parts.join('-')] = {
+        label: parts.map(function (p) {
+          return LABELS[p];
+        }).join(', '),
+        dir: [sx, sy, sz],
+        disabled: sy < 0
+      };
+    }
+  }
+}
+var CHAMFER = 0.2; // ścięcie narożnika – ułamek krawędzi sześcianu
+
+// położenie ścianki w CSS (oś y w dół): normalna ścianki po obrocie = kierunek strony w świecie
+var CUBE_PITCH = [0.35, 1.13]; // [rad] pokazywane pochylenie: min. ok. 20°, maks. ok. 65° od poziomu
+
+var FACE_TRANSFORMS = {
+  front: '',
+  back: 'rotateY(180deg)',
+  right: 'rotateY(90deg)',
+  left: 'rotateY(-90deg)',
+  top: 'rotateX(90deg)',
+  bottom: 'rotateX(-90deg)'
+};
+
+/**
+ * Tworzy ViewCube w kontenerze. Zwraca { element, update(camera), setVisible(on), dispose() }.
+ * update – co klatkę: obrót sześcianu = obrót świata względem kamery (zmieniany tylko, gdy kamera się obróciła).
+ */
+function createViewCube(container, onSelect) {
+  var size = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 74;
+  var root = document.createElement('div');
+  root.className = 'planner-viewcube';
+  root.style.setProperty('--cube', "".concat(size, "px"));
+  root.setAttribute('role', 'group');
+  root.setAttribute('aria-label', 'Widok kamery');
+  var cube = document.createElement('div');
+  cube.className = 'planner-viewcube-cube';
+  root.append(cube);
+
+  // ścianki: ośmiokąty (ścięte rogi)
+  var cut = "".concat(CHAMFER * 100, "%"),
+    rest = "".concat((1 - CHAMFER) * 100, "%");
+  var octagon = "polygon(".concat(cut, " 0, ").concat(rest, " 0, 100% ").concat(cut, ", 100% ").concat(rest, ", ").concat(rest, " 100%, ").concat(cut, " 100%, 0 ").concat(rest, ", 0 ").concat(cut, ")");
+  var _loop = function _loop() {
+    var _Object$entries$_i = _slicedToArray(_Object$entries[_i4], 2),
+      side = _Object$entries$_i[0],
+      def = _Object$entries$_i[1];
+    var face = document.createElement(def.disabled ? 'div' : 'button');
+    face.className = "planner-viewcube-face planner-viewcube-".concat(side);
+    face.textContent = def.label;
+    face.style.transform = "".concat(FACE_TRANSFORMS[side], " translateZ(calc(var(--cube) / 2))");
+    face.style.clipPath = octagon;
+    if (def.disabled) {
+      face.setAttribute('aria-hidden', 'true');
+    } else {
+      face.type = 'button';
+      face.title = "Widok: ".concat(def.label.toLowerCase());
+      face.addEventListener('click', function () {
+        return onSelect(side);
+      });
+      face.addEventListener('pointerdown', function (e) {
+        return e.stopPropagation();
+      });
+    }
+    cube.append(face);
+  };
+  for (var _i4 = 0, _Object$entries = Object.entries(VIEW_SIDES); _i4 < _Object$entries.length; _i4++) {
+    _loop();
+  }
+  // narożniki: trójkąty o wierzchołkach w miejscach ścięć trzech schodzących się ścianek
+  var h = size / 2,
+    c = CHAMFER * size;
+  var w = c * Math.SQRT2,
+    th = w * Math.sqrt(3) / 2; // trójkąt równoboczny: bok i wysokość [px]
+  var v = function v(x, y, z) {
+    return new three__WEBPACK_IMPORTED_MODULE_0__.Vector3(x, y, z);
+  };
+  var _loop2 = function _loop2() {
+    var _Object$entries2$_i = _slicedToArray(_Object$entries2[_i5], 2),
+      key = _Object$entries2$_i[0],
+      def = _Object$entries2$_i[1];
+    var _def$dir = _slicedToArray(def.dir, 3),
+      sx = _def$dir[0],
+      sy = _def$dir[1],
+      sz = _def$dir[2];
+    // układ CSS sześcianu: środek w (0, 0, 0), y w dół – stąd −sy
+    var k = v(sx * h, -sy * h, sz * h);
+    var A = k.clone().add(v(-sx * c, 0, 0)),
+      B = k.clone().add(v(0, sy * c, 0));
+    var C = k.clone().add(v(0, 0, -sz * c));
+    var n = v(sx, -sy, sz).normalize();
+    // element: A = (0, th), B = (w, th), C = (w/2, 0); kolejność A/B tak, żeby przód elementu patrzył na zewnątrz
+    if (B.clone().sub(A).cross(C.clone().sub(A.clone().add(B).multiplyScalar(0.5)).negate()).dot(n) < 0) {
+      var _ref = [B, A];
+      A = _ref[0];
+      B = _ref[1];
+    }
+    var ex = B.clone().sub(A).divideScalar(w);
+    var ey = A.clone().add(B).multiplyScalar(0.5).sub(C).divideScalar(th);
+    var P0 = A.clone().addScaledVector(ey, -th).add(v(h, h, 0)); // (0, 0) elementu; początek kontenera = lewy górny róg
+    var mtx = [ex.x, ex.y, ex.z, 0, ey.x, ey.y, ey.z, 0, n.x, n.y, n.z, 0, P0.x, P0.y, P0.z, 1];
+    var tri = document.createElement(def.disabled ? 'div' : 'button');
+    tri.className = "planner-viewcube-corner".concat(def.disabled ? ' is-disabled' : '');
+    Object.assign(tri.style, {
+      width: "".concat(w, "px"),
+      height: "".concat(th, "px"),
+      transform: "matrix3d(".concat(mtx.map(function (x) {
+        return +x.toFixed(5);
+      }).join(','), ")")
+    });
+    if (def.disabled) {
+      tri.setAttribute('aria-hidden', 'true');
+    } else {
+      tri.type = 'button';
+      tri.title = "Widok pod k\u0105tem: ".concat(def.label);
+      tri.setAttribute('aria-label', tri.title);
+      tri.addEventListener('click', function () {
+        return onSelect(key);
+      });
+      tri.addEventListener('pointerdown', function (e) {
+        return e.stopPropagation();
+      });
+    }
+    cube.append(tri);
+  };
+  for (var _i5 = 0, _Object$entries2 = Object.entries(VIEW_CORNERS); _i5 < _Object$entries2.length; _i5++) {
+    _loop2();
+  }
+  var arrows = document.createElement('div');
+  arrows.className = 'planner-viewcube-arrows';
+  var _loop3 = function _loop3() {
+    var _arr4$_i = _slicedToArray(_arr4[_i6], 3),
+      action = _arr4$_i[0],
+      title = _arr4$_i[1],
+      path = _arr4$_i[2];
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.title = title;
+    b.setAttribute('aria-label', title);
+    b.innerHTML = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"".concat(path, "\"/></svg>");
+    b.addEventListener('click', function () {
+      return onSelect(action);
+    });
+    arrows.append(b);
+  };
+  for (var _i6 = 0, _arr4 = [['rotate-left', 'Obróć widok o 90° w lewo', 'M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3'], ['rotate-right', 'Obróć widok o 90° w prawo', 'M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12h3']]; _i6 < _arr4.length; _i6++) {
+    _loop3();
+  }
+  root.append(arrows);
+  container.append(root);
+  var m = new three__WEBPACK_IMPORTED_MODULE_0__.Matrix4();
+  var euler = new three__WEBPACK_IMPORTED_MODULE_0__.Euler(0, 0, 0, 'YXZ');
+  var q = new three__WEBPACK_IMPORTED_MODULE_0__.Quaternion();
+  var last = '';
+  return {
+    element: root,
+    update: function update(camera) {
+      // obrót kamery: kierunek (wokół pionu) bez zmian, pochylenie ograniczone do CUBE_PITCH
+      euler.setFromQuaternion(camera.quaternion, 'YXZ');
+      euler.x = -three__WEBPACK_IMPORTED_MODULE_0__.MathUtils.clamp(-euler.x, CUBE_PITCH[0], CUBE_PITCH[1]);
+      euler.z = 0;
+      // rotacja widoku (świat -> kamera = odwrotność obrotu kamery) w układzie CSS (y w dół): F·R·F, F = diag(1, −1, 1)
+      m.makeRotationFromQuaternion(q.setFromEuler(euler)).invert();
+      var e = m.elements;
+      var out = new Array(16);
+      for (var col = 0; col < 4; col++) for (var row = 0; row < 4; row++) {
+        var flip = row < 3 && col < 3 && row === 1 !== (col === 1);
+        out[col * 4 + row] = flip ? -e[col * 4 + row] : e[col * 4 + row];
+      }
+      var t = "translateZ(calc(var(--cube) * -1.2)) matrix3d(".concat(out.map(function (v) {
+        return +v.toFixed(5);
+      }).join(','), ")");
+      if (t !== last) {
+        cube.style.transform = t;
+        last = t;
+      }
+    },
+    setVisible: function setVisible(on) {
+      root.hidden = !on;
+    },
+    dispose: function dispose() {
+      root.remove();
+    }
+  };
 }
 
 /***/ },
